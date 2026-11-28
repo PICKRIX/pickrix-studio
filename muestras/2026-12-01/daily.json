@@ -7,7 +7,7 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Champions: Beijing Guoan contra Ratchaburi. El pronóstico de PICKRIX favorece a Beijing Guoan, con 43 %. Llegan con forma parecida: Beijing Guoan ganó uno de sus últimos cinco y Ratchaburi, ninguno. Y ojo: el Over 2.5 sale con 70 %.",
+   "text": "Arrancamos con un partidazo en la Champions de Asia: Beijing Guoan contra Ratchaburi. El pronóstico de PICKRIX favorece a Beijing Guoan, con 43 %. Dato curioso: Ratchaburi no ganó en sus últimos cinco; Beijing Guoan, solo uno. Y ojo: el Over 2.5 sale con 70 %.",
    "highlights": [
     "Beijing Guoan",
     "Ratchaburi",
@@ -17,7 +17,7 @@
    "analysis": {
     "facts": [
      "El pronóstico de PICKRIX favorece a Beijing Guoan, con 43 %.",
-     "Llegan con forma parecida: Beijing Guoan ganó uno de sus últimos cinco y Ratchaburi, ninguno.",
+     "Dato curioso: Ratchaburi no ganó en sus últimos cinco; Beijing Guoan, solo uno.",
      "Y ojo: el Over 2.5 sale con 70 %."
     ],
     "highlights": [
@@ -37,7 +37,7 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Seguimos en la Champions: Buriram United contra Kyoto Sanga. El pronóstico de PICKRIX favorece a Buriram United, con 44 %. La clave: Kyoto Sanga ganó cuatro de sus últimos cinco; Buriram United, dos. Y que anoten ambos sale con 59 %.",
+   "text": "Seguimos en la Champions de Asia: Buriram United contra Kyoto Sanga. El pronóstico de PICKRIX favorece a Buriram United, con 44 %. La clave: Kyoto Sanga ganó cuatro de sus últimos cinco; Buriram United, dos. Y que anoten ambos sale con 59 %.",
    "highlights": [
     "Buriram United",
     "Kyoto Sanga",
@@ -67,26 +67,26 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en la Champions: Johor Darul Takzim contra Daejeon Citizen. El pronóstico de PICKRIX favorece a Johor Darul Takzim, con 72 %. Dato clave: entre los dos suman 22 goles en sus últimos cinco. Y ojo: el Over 2.5 sale con 70 %.",
+   "text": "Ojo con este duelo en la Champions de Asia: Johor contra Daejeon Citizen. El pronóstico de PICKRIX favorece a Johor, con 72 %. Dato clave: entre los dos suman 22 goles en sus últimos cinco. Y ojo: el Over 2.5 sale con 70 %.",
    "highlights": [
-    "Johor Darul Takzim",
+    "Johor",
     "Daejeon Citizen",
     "72 %",
     "Over 2.5"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Johor Darul Takzim, con 72 %.",
+     "El pronóstico de PICKRIX favorece a Johor, con 72 %.",
      "Dato clave: entre los dos suman 22 goles en sus últimos cinco.",
      "Y ojo: el Over 2.5 sale con 70 %."
     ],
     "highlights": [
-     "Johor Darul Takzim",
+     "Johor",
      "Daejeon Citizen",
      "72 %",
      "Over 2.5"
     ],
-    "favorite": "Johor Darul Takzim",
+    "favorite": "Johor",
     "top": {
      "key": "home",
      "p": 72
@@ -97,7 +97,7 @@
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Y cerramos con todo en Primera A: Bucaramanga contra Deportivo Cali. El pronóstico de PICKRIX: duelo parejo, 39 % para Bucaramanga, 28 % de empate y 33 % para Deportivo Cali. La clave: Bucaramanga ganó dos de sus últimos cinco; Deportivo Cali, ninguno. Pinta cerrado: el Under 2.5 sale con 60 %.",
+   "text": "Y cerramos con todo en la Liga de Colombia: Bucaramanga contra Deportivo Cali. El pronóstico de PICKRIX: duelo parejo, 39 % para Bucaramanga, 28 % de empate y 33 % para Deportivo Cali. La clave: Bucaramanga ganó dos de sus últimos cinco; Deportivo Cali, ninguno. Pinta cerrado: el Under 2.5 sale con 60 %.",
    "highlights": [
     "Bucaramanga",
     "Deportivo Cali",

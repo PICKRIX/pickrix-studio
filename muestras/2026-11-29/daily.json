@@ -7,7 +7,7 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Serie A: Sassuolo contra Napoli. El pronóstico de PICKRIX favorece a Napoli, con 47 %. Llegan con forma parecida: Sassuolo ganó ninguno de sus últimos cinco y Napoli, uno. Y ojo: el Over 2.5 sale con 72 %.",
+   "text": "Arrancamos con un partidazo en la Serie A: Sassuolo contra Napoli. El pronóstico de PICKRIX favorece a Napoli, con 47 %. Dato curioso: Sassuolo no ganó en sus últimos cinco; Napoli, solo uno. Y ojo: el Over 2.5 sale con 72 %.",
    "highlights": [
     "Sassuolo",
     "Napoli",
@@ -17,7 +17,7 @@
    "analysis": {
     "facts": [
      "El pronóstico de PICKRIX favorece a Napoli, con 47 %.",
-     "Llegan con forma parecida: Sassuolo ganó ninguno de sus últimos cinco y Napoli, uno.",
+     "Dato curioso: Sassuolo no ganó en sus últimos cinco; Napoli, solo uno.",
      "Y ojo: el Over 2.5 sale con 72 %."
     ],
     "highlights": [
@@ -64,9 +64,9 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en LaLiga: Deportivo La Coruna contra Barcelona. El pronóstico de PICKRIX favorece a Barcelona, con 53 %. La clave: Barcelona ganó sus últimos cinco; Deportivo La Coruna, dos. Y ojo: el Over 2.5 sale con 70 %.",
+   "text": "Ojo con este duelo en LaLiga: Deportivo de La Coruña contra Barcelona. El pronóstico de PICKRIX favorece a Barcelona, con 53 %. La clave: Barcelona ganó sus últimos cinco; Deportivo de La Coruña, dos. Y ojo: el Over 2.5 sale con 70 %.",
    "highlights": [
-    "Deportivo La Coruna",
+    "Deportivo de La Coruña",
     "Barcelona",
     "53 %",
     "Over 2.5"
@@ -74,11 +74,11 @@
    "analysis": {
     "facts": [
      "El pronóstico de PICKRIX favorece a Barcelona, con 53 %.",
-     "La clave: Barcelona ganó sus últimos cinco; Deportivo La Coruna, dos.",
+     "La clave: Barcelona ganó sus últimos cinco; Deportivo de La Coruña, dos.",
      "Y ojo: el Over 2.5 sale con 70 %."
     ],
     "highlights": [
-     "Deportivo La Coruna",
+     "Deportivo de La Coruña",
      "Barcelona",
      "53 %",
      "Over 2.5"
@@ -94,25 +94,25 @@
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Aquí los números se ponen interesantes en la Bundesliga: Dortmund contra Bayer Leverkusen. El pronóstico de PICKRIX: duelo parejo, 37 % para Dortmund, 25 % de empate y 38 % para Bayer Leverkusen. Dato clave: entre los dos suman 18 goles en sus últimos cinco.",
+   "text": "Aquí los números se ponen interesantes en la Bundesliga: Dortmund contra Leverkusen. El pronóstico de PICKRIX: duelo parejo, 37 % para Dortmund, 25 % de empate y 38 % para Leverkusen. Dato clave: entre los dos suman 18 goles en sus últimos cinco.",
    "highlights": [
     "Dortmund",
-    "Bayer Leverkusen",
+    "Leverkusen",
     "37 %",
     "38 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX: duelo parejo, 37 % para Dortmund, 25 % de empate y 38 % para Bayer Leverkusen.",
+     "El pronóstico de PICKRIX: duelo parejo, 37 % para Dortmund, 25 % de empate y 38 % para Leverkusen.",
      "Dato clave: entre los dos suman 18 goles en sus últimos cinco."
     ],
     "highlights": [
      "Dortmund",
-     "Bayer Leverkusen",
+     "Leverkusen",
      "37 %",
      "38 %"
     ],
-    "favorite": "Bayer Leverkusen",
+    "favorite": "Leverkusen",
     "top": {
      "key": "away",
      "p": 38
