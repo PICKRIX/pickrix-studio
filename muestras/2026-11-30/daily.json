@@ -1,0 +1,339 @@
+{
+ "date": "2026-11-30",
+ "greeting": "CRACKS",
+ "saludo": "¡Qué onda, cracks! Ustedes ponen la pasión, nosotros ponemos los números. Hoy tenemos cinco partidazos bajo la lupa. ¡Esto es PICKRIX y arrancamos!",
+ "despedida": "¡Y listo, cracks! Ya tienen los números, ahora toca disfrutar los partidazos. Encuentren más análisis en pickrixapp punto com. Nos vemos mañana y recuerden… ¡No adivinen, analicen!",
+ "segments": [
+  {
+   "id": "match-1",
+   "matchIndex": 0,
+   "text": "Arrancamos con un partidazo en Süper Lig: Göztepe contra Trabzonspor. El pronóstico de PICKRIX: duelo parejo, 40 % para Göztepe, 24 % de empate y 36 % para Trabzonspor. Llegan con forma parecida: Göztepe ganó cuatro de sus últimos cinco y Trabzonspor, tres. Y ojo: el Over 2.5 sale con 60 %.",
+   "highlights": [
+    "Göztepe",
+    "Trabzonspor",
+    "40 %",
+    "36 %",
+    "Over 2.5"
+   ],
+   "analysis": {
+    "facts": [
+     "El pronóstico de PICKRIX: duelo parejo, 40 % para Göztepe, 24 % de empate y 36 % para Trabzonspor.",
+     "Llegan con forma parecida: Göztepe ganó cuatro de sus últimos cinco y Trabzonspor, tres.",
+     "Y ojo: el Over 2.5 sale con 60 %."
+    ],
+    "highlights": [
+     "Göztepe",
+     "Trabzonspor",
+     "40 %",
+     "36 %",
+     "Over 2.5"
+    ],
+    "favorite": "Göztepe",
+    "top": {
+     "key": "home",
+     "p": 40
+    },
+    "xgTotal": 3.1
+   }
+  },
+  {
+   "id": "match-2",
+   "matchIndex": 1,
+   "text": "Y cerramos con todo en Süper Lig: Beşiktaş contra Galatasaray. El pronóstico de PICKRIX: duelo parejo, 38 % para Beşiktaş, 22 % de empate y 40 % para Galatasaray. La clave: Galatasaray ganó sus últimos cinco; Beşiktaş, tres. Y ojo: el Over 2.5 sale con 67 %.",
+   "highlights": [
+    "Beşiktaş",
+    "Galatasaray",
+    "38 %",
+    "40 %",
+    "Over 2.5"
+   ],
+   "analysis": {
+    "facts": [
+     "El pronóstico de PICKRIX: duelo parejo, 38 % para Beşiktaş, 22 % de empate y 40 % para Galatasaray.",
+     "La clave: Galatasaray ganó sus últimos cinco; Beşiktaş, tres.",
+     "Y ojo: el Over 2.5 sale con 67 %."
+    ],
+    "highlights": [
+     "Beşiktaş",
+     "Galatasaray",
+     "38 %",
+     "40 %",
+     "Over 2.5"
+    ],
+    "favorite": "Galatasaray",
+    "top": {
+     "key": "away",
+     "p": 40
+    },
+    "xgTotal": 3.5
+   }
+  }
+ ],
+ "matches": [
+  {
+   "id": "1584481",
+   "date": "2026-11-30T10:00:00-06:00",
+   "league": "Süper Lig",
+   "code": "turkey-superlig",
+   "home": "Göztepe",
+   "away": "Trabzonspor",
+   "homeLogo": "https://media.api-sports.io/football/teams/994.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/998.png",
+   "importance": 30,
+   "oneXtwo": {
+    "home": 40.33,
+    "draw": 23.77,
+    "away": 35.9
+   },
+   "markets": {
+    "over15": 81.7,
+    "under15": 18.3,
+    "over25": 60.14,
+    "under25": 39.86,
+    "over35": 37.79,
+    "under35": 62.21,
+    "btts_yes": 62.2,
+    "btts_no": 37.8,
+    "bo_yes_over": 51.44,
+    "bo_no_under": 29.09,
+    "bo_no_over": 8.71,
+    "bo_yes_under": 10.77
+   },
+   "expectedGoals": {
+    "home": 1.61,
+    "away": 1.5
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-22T10:30:00+00:00",
+     "opponent": "Erzurumspor FK",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–1"
+    },
+    {
+     "date": "2026-11-07T16:00:00+00:00",
+     "opponent": "Başakşehir",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-10-31T16:00:00+00:00",
+     "opponent": "Fenerbahçe",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-10-25T16:00:00+00:00",
+     "opponent": "Çorum FK",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-10-18T13:00:00+00:00",
+     "opponent": "Kocaelispor",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–2"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-26T20:00:00+00:00",
+     "opponent": "CSKA Sofia",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-11-22T16:00:00+00:00",
+     "opponent": "Eyüpspor",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-15T14:00:00+00:00",
+     "opponent": "Zenit",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "3–0"
+    },
+    {
+     "date": "2026-11-08T15:30:00+00:00",
+     "opponent": "Alanyaspor",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–2"
+    },
+    {
+     "date": "2026-11-05T17:45:00+00:00",
+     "opponent": "SC Freiburg",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "0–1"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
+   "id": "1584476",
+   "date": "2026-11-30T12:00:00-06:00",
+   "league": "Süper Lig",
+   "code": "turkey-superlig",
+   "home": "Beşiktaş",
+   "away": "Galatasaray",
+   "homeLogo": "https://media.api-sports.io/football/teams/549.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/645.png",
+   "importance": 30,
+   "oneXtwo": {
+    "home": 37.51,
+    "draw": 22.43,
+    "away": 40.06
+   },
+   "markets": {
+    "over15": 85.94,
+    "under15": 14.06,
+    "over25": 67.1,
+    "under25": 32.9,
+    "over35": 45.39,
+    "under35": 54.61,
+    "btts_yes": 67.61,
+    "btts_no": 32.39,
+    "bo_yes_over": 58.19,
+    "bo_no_under": 23.49,
+    "bo_no_over": 8.9,
+    "bo_yes_under": 9.42
+   },
+   "expectedGoals": {
+    "home": 1.7,
+    "away": 1.76
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-26T17:45:00+00:00",
+     "opponent": "Hapoel Beer Sheva",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-11-22T13:00:00+00:00",
+     "opponent": "Konyaspor",
+     "atHome": false,
+     "goalsFor": 4,
+     "goalsAgainst": 2,
+     "outcome": "G",
+     "score": "2–4"
+    },
+    {
+     "date": "2026-11-08T18:00:00+00:00",
+     "opponent": "Gençlerbirliği S.K.",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "3–0"
+    },
+    {
+     "date": "2026-11-05T20:00:00+00:00",
+     "opponent": "Celtic",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "3–2"
+    },
+    {
+     "date": "2026-11-01T16:00:00+00:00",
+     "opponent": "Kasımpaşa",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-24T17:45:00+00:00",
+     "opponent": "Aston Villa",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-21T13:00:00+00:00",
+     "opponent": "Samsunspor",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-11-07T16:00:00+00:00",
+     "opponent": "Amed",
+     "atHome": true,
+     "goalsFor": 4,
+     "goalsAgainst": 3,
+     "outcome": "G",
+     "score": "4–3"
+    },
+    {
+     "date": "2026-11-03T17:45:00+00:00",
+     "opponent": "VfB Stuttgart",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-10-30T17:00:00+00:00",
+     "opponent": "Konyaspor",
+     "atHome": false,
+     "goalsFor": 4,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–4"
+    }
+   ],
+   "quality": "exploratory"
+  }
+ ],
+ "check": {
+  "ok": false,
+  "problems": [
+   "long:match-1",
+   "long:match-2"
+  ]
+ }
+}
