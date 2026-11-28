@@ -12,6 +12,9 @@ on:
       date:
         description: 'Fecha exacta AAAA-MM-DD (opcional, tiene prioridad sobre day)'
         default: ''
+      daily_desde:
+        description: 'Solo DIARIO: partidos que empiecen después de HH:MM (CDMX), sin repetir ESTELARES'
+        default: ''
   push:
     branches: [main]
     paths: ['daily/**', '.github/workflows/pickrix-daily-datos.yml']
@@ -37,6 +40,7 @@ jobs:
         env:
           PICKRIX_DAY: ${{ github.event.inputs.day || '1' }}
           PICKRIX_DATE: ${{ github.event.inputs.date || '' }}
+          PICKRIX_DAILY_DESDE: ${{ github.event.inputs.daily_desde || '' }}
         run: |
           node daily/prepare.mjs | tee prep.log
           echo "dir=muestras/$(cat muestras/ULTIMA.txt)" >> "$GITHUB_OUTPUT"
