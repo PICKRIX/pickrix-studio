@@ -7,29 +7,50 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en LaLiga: Real Sociedad contra Real Madrid. El pronóstico de PICKRIX favorece a Real Madrid, con 48 %. La clave: Real Madrid ganó sus últimos cinco; Real Sociedad, uno. Y ojo: el Over 2.5 sale con 68 %.",
+   "text": "Arrancamos con un partidazo en LaLiga: Real Sociedad contra Real Madrid. Real Madrid ganó cuatro de sus últimos cinco; Real Sociedad, uno. El pronóstico de PICKRIX: gana Real Madrid, con 45 %. Doble oportunidad: Real Madrid o empate, con 67 %. Y el combinado: ambos marcan y Over 2.5, con 58 %.",
    "highlights": [
     "Real Sociedad",
     "Real Madrid",
-    "48 %",
-    "Over 2.5"
+    "45 %",
+    "67 %",
+    "58 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Real Madrid, con 48 %.",
-     "La clave: Real Madrid ganó sus últimos cinco; Real Sociedad, uno.",
-     "Y ojo: el Over 2.5 sale con 68 %."
+     "Real Madrid ganó cuatro de sus últimos cinco; Real Sociedad, uno.",
+     "El pronóstico de PICKRIX: gana Real Madrid, con 45 %.",
+     "Doble oportunidad: Real Madrid o empate, con 67 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 58 %."
     ],
     "highlights": [
      "Real Sociedad",
      "Real Madrid",
-     "48 %",
-     "Over 2.5"
+     "45 %",
+     "67 %",
+     "58 %"
     ],
     "favorite": "Real Madrid",
     "top": {
      "key": "away",
-     "p": 48
+     "p": 45
+    },
+    "picks": {
+     "result": {
+      "team": "Real Madrid",
+      "side": "away",
+      "p": 45,
+      "clear": true
+     },
+     "dc": {
+      "label": "Real Madrid o empate",
+      "code": "X2",
+      "p": 67
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 58,
+      "combo": true
+     }
     },
     "xgTotal": 3.5
    }
@@ -37,26 +58,50 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Seguimos en la Premier: Hull City contra Nottingham Forest. El pronóstico de PICKRIX favorece a Hull City, con 49 %. Llegan con forma parecida: Hull City ganó uno de sus últimos cinco y Nottingham Forest, dos.",
+   "text": "Seguimos en la Premier: Hull City contra Nottingham Forest. Llegan parejos: Hull City ganó uno de sus últimos cinco y Nottingham Forest, dos. El pronóstico de PICKRIX: gana Hull City, con 49 %. Doble oportunidad: Hull City o empate, con 75 %. Y en goles: Under 2.5, con 54 %.",
    "highlights": [
     "Hull City",
     "Nottingham Forest",
-    "49 %"
+    "49 %",
+    "75 %",
+    "54 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Hull City, con 49 %.",
-     "Llegan con forma parecida: Hull City ganó uno de sus últimos cinco y Nottingham Forest, dos."
+     "Llegan parejos: Hull City ganó uno de sus últimos cinco y Nottingham Forest, dos.",
+     "El pronóstico de PICKRIX: gana Hull City, con 49 %.",
+     "Doble oportunidad: Hull City o empate, con 75 %.",
+     "Y en goles: Under 2.5, con 54 %."
     ],
     "highlights": [
      "Hull City",
      "Nottingham Forest",
-     "49 %"
+     "49 %",
+     "75 %",
+     "54 %"
     ],
     "favorite": "Hull City",
     "top": {
      "key": "home",
      "p": 49
+    },
+    "picks": {
+     "result": {
+      "team": "Hull City",
+      "side": "home",
+      "p": 49,
+      "clear": true
+     },
+     "dc": {
+      "label": "Hull City o empate",
+      "code": "1X",
+      "p": 75
+     },
+     "goals": {
+      "label": "Under 2.5",
+      "p": 54,
+      "combo": false
+     }
     },
     "xgTotal": 2.5
    }
@@ -64,53 +109,101 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en la Premier: Aston Villa contra Everton. El pronóstico de PICKRIX favorece a Aston Villa, con 52 %. La clave: Everton ganó tres de sus últimos cinco; Aston Villa, ninguno.",
+   "text": "Ojo con este duelo en la Premier: Aston Villa contra Everton. Everton ganó tres de sus últimos cinco; Aston Villa, ninguno. El pronóstico de PICKRIX: gana Aston Villa, con 47 %. Doble oportunidad: Aston Villa o empate, con 73 %. Y en goles: Under 2.5, con 52 %.",
    "highlights": [
     "Aston Villa",
     "Everton",
+    "47 %",
+    "73 %",
     "52 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Aston Villa, con 52 %.",
-     "La clave: Everton ganó tres de sus últimos cinco; Aston Villa, ninguno."
+     "Everton ganó tres de sus últimos cinco; Aston Villa, ninguno.",
+     "El pronóstico de PICKRIX: gana Aston Villa, con 47 %.",
+     "Doble oportunidad: Aston Villa o empate, con 73 %.",
+     "Y en goles: Under 2.5, con 52 %."
     ],
     "highlights": [
      "Aston Villa",
      "Everton",
+     "47 %",
+     "73 %",
      "52 %"
     ],
     "favorite": "Aston Villa",
     "top": {
      "key": "home",
-     "p": 52
+     "p": 47
     },
-    "xgTotal": 2.7
+    "picks": {
+     "result": {
+      "team": "Aston Villa",
+      "side": "home",
+      "p": 47,
+      "clear": true
+     },
+     "dc": {
+      "label": "Aston Villa o empate",
+      "code": "1X",
+      "p": 73
+     },
+     "goals": {
+      "label": "Under 2.5",
+      "p": 52,
+      "combo": false
+     }
+    },
+    "xgTotal": 2.6
    }
   },
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Aquí los números se ponen interesantes en la Premier: Bournemouth contra Brighton. El pronóstico de PICKRIX favorece a Bournemouth, con 57 %. Dato clave: entre los dos suman 19 goles en sus últimos cinco.",
+   "text": "Aquí los números se ponen interesantes en la Premier: Bournemouth contra Brighton. Entre los dos suman 19 goles en sus últimos cinco. El pronóstico de PICKRIX: gana Bournemouth, con 57 %. Doble oportunidad: Bournemouth o empate, con 82 %. Y en goles: Under 2.5, con 54 %.",
    "highlights": [
     "Bournemouth",
     "Brighton",
-    "57 %"
+    "57 %",
+    "82 %",
+    "54 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Bournemouth, con 57 %.",
-     "Dato clave: entre los dos suman 19 goles en sus últimos cinco."
+     "Entre los dos suman 19 goles en sus últimos cinco.",
+     "El pronóstico de PICKRIX: gana Bournemouth, con 57 %.",
+     "Doble oportunidad: Bournemouth o empate, con 82 %.",
+     "Y en goles: Under 2.5, con 54 %."
     ],
     "highlights": [
      "Bournemouth",
      "Brighton",
-     "57 %"
+     "57 %",
+     "82 %",
+     "54 %"
     ],
     "favorite": "Bournemouth",
     "top": {
      "key": "home",
      "p": 57
+    },
+    "picks": {
+     "result": {
+      "team": "Bournemouth",
+      "side": "home",
+      "p": 57,
+      "clear": true
+     },
+     "dc": {
+      "label": "Bournemouth o empate",
+      "code": "1X",
+      "p": 82
+     },
+     "goals": {
+      "label": "Under 2.5",
+      "p": 54,
+      "combo": false
+     }
     },
     "xgTotal": 2.5
    }
@@ -118,31 +211,52 @@
   {
    "id": "match-5",
    "matchIndex": 4,
-   "text": "Y cerramos con todo en LaLiga: Barcelona contra Atlético de Madrid. El pronóstico de PICKRIX favorece a Barcelona, con 51 %. La clave: Barcelona ganó sus últimos cinco; Atlético de Madrid, tres. Y ojo: el Over 2.5 sale con 65 %.",
+   "text": "Y cerramos con todo en LaLiga: Barcelona contra Atlético de Madrid. Barcelona ganó sus últimos cinco; Atlético de Madrid, tres. El pronóstico de PICKRIX: gana Barcelona, con 52 %. Doble oportunidad: Barcelona o empate, con 73 %. Y el combinado: ambos marcan y Over 2.5, con 59 %.",
    "highlights": [
     "Barcelona",
     "Atlético de Madrid",
-    "51 %",
-    "Over 2.5"
+    "52 %",
+    "73 %",
+    "59 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Barcelona, con 51 %.",
-     "La clave: Barcelona ganó sus últimos cinco; Atlético de Madrid, tres.",
-     "Y ojo: el Over 2.5 sale con 65 %."
+     "Barcelona ganó sus últimos cinco; Atlético de Madrid, tres.",
+     "El pronóstico de PICKRIX: gana Barcelona, con 52 %.",
+     "Doble oportunidad: Barcelona o empate, con 73 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 59 %."
     ],
     "highlights": [
      "Barcelona",
      "Atlético de Madrid",
-     "51 %",
-     "Over 2.5"
+     "52 %",
+     "73 %",
+     "59 %"
     ],
     "favorite": "Barcelona",
     "top": {
      "key": "home",
-     "p": 51
+     "p": 52
     },
-    "xgTotal": 3.4
+    "picks": {
+     "result": {
+      "team": "Barcelona",
+      "side": "home",
+      "p": 52,
+      "clear": true
+     },
+     "dc": {
+      "label": "Barcelona o empate",
+      "code": "1X",
+      "p": 73
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 59,
+      "combo": true
+     }
+    },
+    "xgTotal": 3.6
    }
   }
  ],
@@ -158,27 +272,27 @@
    "awayLogo": "https://media.api-sports.io/football/teams/541.png",
    "importance": 100,
    "oneXtwo": {
-    "home": 30.09,
-    "draw": 21.82,
-    "away": 48.09
+    "home": 32.53,
+    "draw": 22.05,
+    "away": 45.42
    },
    "markets": {
-    "over15": 86.23,
-    "under15": 13.77,
-    "over25": 67.6,
-    "under25": 32.4,
-    "over35": 45.97,
-    "under35": 54.03,
-    "btts_yes": 67.17,
-    "btts_no": 32.83,
-    "bo_yes_over": 58,
-    "bo_no_under": 23.23,
-    "bo_no_over": 9.6,
-    "bo_yes_under": 9.17
+    "over15": 86.3,
+    "under15": 13.7,
+    "over25": 67.72,
+    "under25": 32.28,
+    "over35": 46.11,
+    "under35": 53.89,
+    "btts_yes": 67.68,
+    "btts_no": 32.32,
+    "bo_yes_over": 58.46,
+    "bo_no_under": 23.07,
+    "bo_no_over": 9.25,
+    "bo_yes_under": 9.21
    },
    "expectedGoals": {
-    "home": 1.52,
-    "away": 1.96
+    "home": 1.59,
+    "away": 1.9
    },
    "homeRecent": [
     {
@@ -229,6 +343,15 @@
    ],
    "awayRecent": [
     {
+     "date": "2026-11-28T20:00:00+00:00",
+     "opponent": "Alaves",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "1–2"
+    },
+    {
      "date": "2026-11-24T20:00:00+00:00",
      "opponent": "PSV Eindhoven",
      "atHome": true,
@@ -263,15 +386,6 @@
      "goalsAgainst": 2,
      "outcome": "G",
      "score": "2–3"
-    },
-    {
-     "date": "2026-11-01T15:15:00+00:00",
-     "opponent": "Racing Santander",
-     "atHome": false,
-     "goalsFor": 3,
-     "goalsAgainst": 0,
-     "outcome": "G",
-     "score": "0–3"
     }
    ],
    "quality": "exploratory"
@@ -416,29 +530,38 @@
    "awayLogo": "https://media.api-sports.io/football/teams/45.png",
    "importance": 88,
    "oneXtwo": {
-    "home": 51.93,
-    "draw": 24.45,
-    "away": 23.62
+    "home": 46.75,
+    "draw": 25.78,
+    "away": 27.47
    },
    "markets": {
-    "over15": 74.91,
-    "under15": 25.09,
-    "over25": 50.34,
-    "under25": 49.66,
-    "over35": 28.32,
-    "under35": 71.68,
-    "btts_yes": 52.09,
-    "btts_no": 47.91,
-    "bo_yes_over": 40.46,
-    "bo_no_under": 38.03,
-    "bo_no_over": 9.88,
-    "bo_yes_under": 11.63
+    "over15": 73.06,
+    "under15": 26.94,
+    "over25": 47.89,
+    "under25": 52.11,
+    "over35": 26.17,
+    "under35": 73.83,
+    "btts_yes": 51.53,
+    "btts_no": 48.47,
+    "bo_yes_over": 39.27,
+    "bo_no_under": 39.85,
+    "bo_no_over": 8.62,
+    "bo_yes_under": 12.26
    },
    "expectedGoals": {
-    "home": 1.66,
-    "away": 1.03
+    "home": 1.5,
+    "away": 1.09
    },
    "homeRecent": [
+    {
+     "date": "2026-11-28T17:30:00+00:00",
+     "opponent": "Ipswich",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    },
     {
      "date": "2026-11-24T17:45:00+00:00",
      "opponent": "Galatasaray",
@@ -474,15 +597,6 @@
      "goalsAgainst": 3,
      "outcome": "P",
      "score": "3–0"
-    },
-    {
-     "date": "2026-10-31T20:00:00+00:00",
-     "opponent": "Fulham",
-     "atHome": true,
-     "goalsFor": 1,
-     "goalsAgainst": 1,
-     "outcome": "E",
-     "score": "1–1"
     }
    ],
    "awayRecent": [
@@ -674,27 +788,27 @@
    "awayLogo": "https://media.api-sports.io/football/teams/530.png",
    "importance": 100,
    "oneXtwo": {
-    "home": 50.97,
-    "draw": 21.91,
-    "away": 27.12
+    "home": 51.7,
+    "draw": 21.04,
+    "away": 27.26
    },
    "markets": {
-    "over15": 84.71,
-    "under15": 15.29,
-    "over25": 65,
-    "under25": 35,
-    "over35": 43.01,
-    "under35": 56.99,
-    "btts_yes": 64.44,
-    "btts_no": 35.56,
-    "bo_yes_over": 54.88,
-    "bo_no_under": 25.44,
-    "bo_no_over": 10.13,
-    "bo_yes_under": 9.56
+    "over15": 87.25,
+    "under15": 12.75,
+    "over25": 69.41,
+    "under25": 30.59,
+    "over35": 48.1,
+    "under35": 51.9,
+    "btts_yes": 67.86,
+    "btts_no": 32.14,
+    "bo_yes_over": 59.19,
+    "bo_no_under": 21.93,
+    "bo_no_over": 10.21,
+    "bo_yes_under": 8.66
    },
    "expectedGoals": {
-    "home": 1.96,
-    "away": 1.39
+    "home": 2.1,
+    "away": 1.49
    },
    "homeRecent": [
     {
@@ -745,6 +859,15 @@
    ],
    "awayRecent": [
     {
+     "date": "2026-11-28T17:30:00+00:00",
+     "opponent": "Elche",
+     "atHome": false,
+     "goalsFor": 3,
+     "goalsAgainst": 2,
+     "outcome": "G",
+     "score": "2–3"
+    },
+    {
      "date": "2026-11-25T20:00:00+00:00",
      "opponent": "Viking",
      "atHome": true,
@@ -779,25 +902,13 @@
      "goalsAgainst": 2,
      "outcome": "P",
      "score": "0–2"
-    },
-    {
-     "date": "2026-10-31T13:00:00+00:00",
-     "opponent": "Levante",
-     "atHome": false,
-     "goalsFor": 2,
-     "goalsAgainst": 0,
-     "outcome": "G",
-     "score": "0–2"
     }
    ],
    "quality": "exploratory"
   }
  ],
  "check": {
-  "ok": false,
-  "problems": [
-   "long:match-1",
-   "long:match-5"
-  ]
+  "ok": true,
+  "problems": []
  }
 }

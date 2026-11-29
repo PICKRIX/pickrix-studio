@@ -7,29 +7,50 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Premier: Chelsea contra Crystal Palace. El pronóstico de PICKRIX favorece a Chelsea, con 50 %. Llegan con forma parecida: Chelsea ganó uno de sus últimos cinco y Crystal Palace, uno. Y ojo: el Over 2.5 sale con 65 %.",
+   "text": "Arrancamos con un partidazo en la Premier: Chelsea contra Crystal Palace. Llegan parejos: Chelsea ganó uno de sus últimos cinco y Crystal Palace, uno. El pronóstico de PICKRIX: gana Chelsea, con 50 %. Doble oportunidad: Chelsea o empate, con 72 %. Y el combinado: ambos marcan y Over 2.5, con 55 %.",
    "highlights": [
     "Chelsea",
     "Crystal Palace",
     "50 %",
-    "Over 2.5"
+    "72 %",
+    "55 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Chelsea, con 50 %.",
-     "Llegan con forma parecida: Chelsea ganó uno de sus últimos cinco y Crystal Palace, uno.",
-     "Y ojo: el Over 2.5 sale con 65 %."
+     "Llegan parejos: Chelsea ganó uno de sus últimos cinco y Crystal Palace, uno.",
+     "El pronóstico de PICKRIX: gana Chelsea, con 50 %.",
+     "Doble oportunidad: Chelsea o empate, con 72 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 55 %."
     ],
     "highlights": [
      "Chelsea",
      "Crystal Palace",
      "50 %",
-     "Over 2.5"
+     "72 %",
+     "55 %"
     ],
     "favorite": "Chelsea",
     "top": {
      "key": "home",
      "p": 50
+    },
+    "picks": {
+     "result": {
+      "team": "Chelsea",
+      "side": "home",
+      "p": 50,
+      "clear": true
+     },
+     "dc": {
+      "label": "Chelsea o empate",
+      "code": "1X",
+      "p": 72
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 55,
+      "combo": true
+     }
     },
     "xgTotal": 3.4
    }
@@ -37,26 +58,50 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Seguimos en la Premier: Liverpool contra Sunderland. El pronóstico de PICKRIX favorece a Liverpool, con 62 %. La clave: Liverpool ganó tres de sus últimos cinco; Sunderland, uno.",
+   "text": "Seguimos en la Premier: Liverpool contra Sunderland. Liverpool ganó tres de sus últimos cinco; Sunderland, uno. El pronóstico de PICKRIX: gana Liverpool, con 62 %. Doble oportunidad: Liverpool o empate, con 83 %. Y en goles: Over 2.5, con 53 %.",
    "highlights": [
     "Liverpool",
     "Sunderland",
-    "62 %"
+    "62 %",
+    "83 %",
+    "53 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Liverpool, con 62 %.",
-     "La clave: Liverpool ganó tres de sus últimos cinco; Sunderland, uno."
+     "Liverpool ganó tres de sus últimos cinco; Sunderland, uno.",
+     "El pronóstico de PICKRIX: gana Liverpool, con 62 %.",
+     "Doble oportunidad: Liverpool o empate, con 83 %.",
+     "Y en goles: Over 2.5, con 53 %."
     ],
     "highlights": [
      "Liverpool",
      "Sunderland",
-     "62 %"
+     "62 %",
+     "83 %",
+     "53 %"
     ],
     "favorite": "Liverpool",
     "top": {
      "key": "home",
      "p": 62
+    },
+    "picks": {
+     "result": {
+      "team": "Liverpool",
+      "side": "home",
+      "p": 62,
+      "clear": true
+     },
+     "dc": {
+      "label": "Liverpool o empate",
+      "code": "1X",
+      "p": 83
+     },
+     "goals": {
+      "label": "Over 2.5",
+      "p": 53,
+      "combo": false
+     }
     },
     "xgTotal": 2.8
    }
@@ -64,31 +109,50 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en la Premier: Manchester City contra Leeds. El pronóstico de PICKRIX: duelo parejo, 42 % para Manchester City, 23 % de empate y 35 % para Leeds. Llegan con forma parecida: Manchester City ganó uno de sus últimos cinco y Leeds, dos. Y ojo: el Over 2.5 sale con 64 %.",
+   "text": "Ojo con este duelo en la Premier: Manchester City contra Leeds. Leeds ganó tres de sus últimos cinco; Manchester City, uno. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Manchester City, con 39 %. Doble oportunidad: Manchester City o empate, con 62 %. Y el combinado: ambos marcan y Over 2.5, con 56 %.",
    "highlights": [
     "Manchester City",
     "Leeds",
-    "42 %",
-    "35 %",
-    "Over 2.5"
+    "39 %",
+    "62 %",
+    "56 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX: duelo parejo, 42 % para Manchester City, 23 % de empate y 35 % para Leeds.",
-     "Llegan con forma parecida: Manchester City ganó uno de sus últimos cinco y Leeds, dos.",
-     "Y ojo: el Over 2.5 sale con 64 %."
+     "Leeds ganó tres de sus últimos cinco; Manchester City, uno.",
+     "Duelo parejo, pero el pronóstico de PICKRIX se inclina por Manchester City, con 39 %.",
+     "Doble oportunidad: Manchester City o empate, con 62 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 56 %."
     ],
     "highlights": [
      "Manchester City",
      "Leeds",
-     "42 %",
-     "35 %",
-     "Over 2.5"
+     "39 %",
+     "62 %",
+     "56 %"
     ],
     "favorite": "Manchester City",
     "top": {
      "key": "home",
-     "p": 42
+     "p": 39
+    },
+    "picks": {
+     "result": {
+      "team": "Manchester City",
+      "side": "home",
+      "p": 39,
+      "clear": false
+     },
+     "dc": {
+      "label": "Manchester City o empate",
+      "code": "1X",
+      "p": 62
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 56,
+      "combo": true
+     }
     },
     "xgTotal": 3.3
    }
@@ -96,26 +160,50 @@
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Aquí los números se ponen interesantes en la Premier: Brentford contra Arsenal. El pronóstico de PICKRIX favorece a Brentford, con 48 %. Dato clave: entre los dos suman 16 goles en sus últimos cinco.",
+   "text": "Aquí los números se ponen interesantes en la Premier: Brentford contra Arsenal. Entre los dos suman 19 goles en sus últimos cinco. El pronóstico de PICKRIX: gana Brentford, con 51 %. Doble oportunidad: Brentford o empate, con 75 %. Y en goles: ambos marcan, con 55 %.",
    "highlights": [
     "Brentford",
     "Arsenal",
-    "48 %"
+    "51 %",
+    "75 %",
+    "55 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Brentford, con 48 %.",
-     "Dato clave: entre los dos suman 16 goles en sus últimos cinco."
+     "Entre los dos suman 19 goles en sus últimos cinco.",
+     "El pronóstico de PICKRIX: gana Brentford, con 51 %.",
+     "Doble oportunidad: Brentford o empate, con 75 %.",
+     "Y en goles: ambos marcan, con 55 %."
     ],
     "highlights": [
      "Brentford",
      "Arsenal",
-     "48 %"
+     "51 %",
+     "75 %",
+     "55 %"
     ],
     "favorite": "Brentford",
     "top": {
      "key": "home",
-     "p": 48
+     "p": 51
+    },
+    "picks": {
+     "result": {
+      "team": "Brentford",
+      "side": "home",
+      "p": 51,
+      "clear": true
+     },
+     "dc": {
+      "label": "Brentford o empate",
+      "code": "1X",
+      "p": 75
+     },
+     "goals": {
+      "label": "ambos marcan",
+      "p": 55,
+      "combo": false
+     }
     },
     "xgTotal": 2.8
    }
@@ -123,29 +211,50 @@
   {
    "id": "match-5",
    "matchIndex": 4,
-   "text": "Y cerramos con todo en la Premier: Newcastle contra Manchester United. El pronóstico de PICKRIX favorece a Newcastle, con 53 %. Llegan con forma parecida: Newcastle ganó uno de sus últimos cinco y Manchester United, uno. Y ojo: el Over 2.5 sale con 62 %.",
+   "text": "Y cerramos con todo en la Premier: Newcastle contra Manchester United. Llegan parejos: Newcastle ganó uno de sus últimos cinco y Manchester United, uno. El pronóstico de PICKRIX: gana Newcastle, con 56 %. Doble oportunidad: Newcastle o empate, con 77 %. Y el combinado: ambos marcan y Over 2.5, con 51 %.",
    "highlights": [
     "Newcastle",
     "Manchester United",
-    "53 %",
-    "Over 2.5"
+    "56 %",
+    "77 %",
+    "51 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Newcastle, con 53 %.",
-     "Llegan con forma parecida: Newcastle ganó uno de sus últimos cinco y Manchester United, uno.",
-     "Y ojo: el Over 2.5 sale con 62 %."
+     "Llegan parejos: Newcastle ganó uno de sus últimos cinco y Manchester United, uno.",
+     "El pronóstico de PICKRIX: gana Newcastle, con 56 %.",
+     "Doble oportunidad: Newcastle o empate, con 77 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 51 %."
     ],
     "highlights": [
      "Newcastle",
      "Manchester United",
-     "53 %",
-     "Over 2.5"
+     "56 %",
+     "77 %",
+     "51 %"
     ],
     "favorite": "Newcastle",
     "top": {
      "key": "home",
-     "p": 53
+     "p": 56
+    },
+    "picks": {
+     "result": {
+      "team": "Newcastle",
+      "side": "home",
+      "p": 56,
+      "clear": true
+     },
+     "dc": {
+      "label": "Newcastle o empate",
+      "code": "1X",
+      "p": 77
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 51,
+      "combo": true
+     }
     },
     "xgTotal": 3.2
    }
@@ -421,27 +530,27 @@
    "awayLogo": "https://media.api-sports.io/football/teams/63.png",
    "importance": 102,
    "oneXtwo": {
-    "home": 41.83,
-    "draw": 23.05,
-    "away": 35.12
+    "home": 39.3,
+    "draw": 22.97,
+    "away": 37.73
    },
    "markets": {
-    "over15": 83.84,
-    "under15": 16.16,
-    "over25": 63.56,
-    "under25": 36.44,
-    "over35": 41.42,
-    "under35": 58.58,
-    "btts_yes": 64.77,
-    "btts_no": 35.23,
-    "bo_yes_over": 54.66,
-    "bo_no_under": 26.33,
-    "bo_no_over": 8.9,
-    "bo_yes_under": 10.11
+    "over15": 84.31,
+    "under15": 15.69,
+    "over25": 64.34,
+    "under25": 35.66,
+    "over35": 42.28,
+    "under35": 57.72,
+    "btts_yes": 65.49,
+    "btts_no": 34.51,
+    "bo_yes_over": 55.5,
+    "bo_no_under": 25.68,
+    "bo_no_over": 8.83,
+    "bo_yes_under": 9.98
    },
    "expectedGoals": {
-    "home": 1.72,
-    "away": 1.56
+    "home": 1.68,
+    "away": 1.64
    },
    "homeRecent": [
     {
@@ -492,6 +601,15 @@
    ],
    "awayRecent": [
     {
+     "date": "2026-11-28T15:00:00+00:00",
+     "opponent": "Coventry",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "3–0"
+    },
+    {
      "date": "2026-11-21T15:00:00+00:00",
      "opponent": "Chelsea",
      "atHome": false,
@@ -526,15 +644,6 @@
      "goalsAgainst": 0,
      "outcome": "E",
      "score": "0–0"
-    },
-    {
-     "date": "2026-10-18T13:00:00+00:00",
-     "opponent": "Manchester United",
-     "atHome": true,
-     "goalsFor": 1,
-     "goalsAgainst": 1,
-     "outcome": "E",
-     "score": "1–1"
     }
    ],
    "quality": "exploratory"
@@ -550,29 +659,38 @@
    "awayLogo": "https://media.api-sports.io/football/teams/42.png",
    "importance": 102,
    "oneXtwo": {
-    "home": 47.53,
-    "draw": 24.63,
-    "away": 27.84
+    "home": 51.4,
+    "draw": 23.88,
+    "away": 24.72
    },
    "markets": {
-    "over15": 76.8,
-    "under15": 23.2,
-    "over25": 52.93,
-    "under25": 47.07,
-    "over35": 30.69,
-    "under35": 69.31,
-    "btts_yes": 55.48,
-    "btts_no": 44.52,
-    "bo_yes_over": 43.84,
-    "bo_no_under": 35.42,
-    "bo_no_over": 9.1,
-    "bo_yes_under": 11.64
+    "over15": 77.4,
+    "under15": 22.6,
+    "over25": 53.77,
+    "under25": 46.23,
+    "over35": 31.48,
+    "under35": 68.52,
+    "btts_yes": 55.12,
+    "btts_no": 44.88,
+    "bo_yes_over": 43.83,
+    "bo_no_under": 34.95,
+    "bo_no_over": 9.94,
+    "bo_yes_under": 11.28
    },
    "expectedGoals": {
-    "home": 1.62,
-    "away": 1.18
+    "home": 1.71,
+    "away": 1.12
    },
    "homeRecent": [
+    {
+     "date": "2026-11-28T15:00:00+00:00",
+     "opponent": "Manchester United",
+     "atHome": false,
+     "goalsFor": 4,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–4"
+    },
     {
      "date": "2026-11-23T20:00:00+00:00",
      "opponent": "Everton",
@@ -608,15 +726,6 @@
      "goalsAgainst": 3,
      "outcome": "P",
      "score": "3–2"
-    },
-    {
-     "date": "2026-10-25T14:00:00+00:00",
-     "opponent": "Hull City",
-     "atHome": false,
-     "goalsFor": 1,
-     "goalsAgainst": 1,
-     "outcome": "E",
-     "score": "1–1"
     }
    ],
    "awayRecent": [
@@ -679,27 +788,27 @@
    "awayLogo": "https://media.api-sports.io/football/teams/33.png",
    "importance": 102,
    "oneXtwo": {
-    "home": 52.91,
-    "draw": 22.13,
-    "away": 24.96
+    "home": 56.09,
+    "draw": 21.38,
+    "away": 22.53
    },
    "markets": {
-    "over15": 82.86,
-    "under15": 17.14,
-    "over25": 61.98,
-    "under25": 38.02,
-    "over35": 39.71,
-    "under35": 60.29,
-    "btts_yes": 61.42,
-    "btts_no": 38.58,
-    "bo_yes_over": 51.43,
-    "bo_no_under": 28.03,
-    "bo_no_over": 10.55,
-    "bo_yes_under": 9.99
+    "over15": 83.38,
+    "under15": 16.62,
+    "over25": 62.82,
+    "under25": 37.18,
+    "over35": 40.62,
+    "under35": 59.38,
+    "btts_yes": 61.04,
+    "btts_no": 38.96,
+    "bo_yes_over": 51.4,
+    "bo_no_under": 27.54,
+    "bo_no_over": 11.42,
+    "bo_yes_under": 9.64
    },
    "expectedGoals": {
-    "home": 1.93,
-    "away": 1.27
+    "home": 2.02,
+    "away": 1.21
    },
    "homeRecent": [
     {
@@ -750,6 +859,15 @@
    ],
    "awayRecent": [
     {
+     "date": "2026-11-28T15:00:00+00:00",
+     "opponent": "Brentford",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 4,
+     "outcome": "P",
+     "score": "0–4"
+    },
+    {
      "date": "2026-11-25T20:00:00+00:00",
      "opponent": "Sporting CP",
      "atHome": false,
@@ -784,15 +902,6 @@
      "goalsAgainst": 2,
      "outcome": "G",
      "score": "3–2"
-    },
-    {
-     "date": "2026-10-31T12:30:00+00:00",
-     "opponent": "Chelsea",
-     "atHome": false,
-     "goalsFor": 0,
-     "goalsAgainst": 2,
-     "outcome": "P",
-     "score": "2–0"
     }
    ],
    "quality": "exploratory"
@@ -801,9 +910,7 @@
  "check": {
   "ok": false,
   "problems": [
-   "long:match-1",
-   "long:match-3",
-   "long:match-5"
+   "long:match-3"
   ]
  }
 }
