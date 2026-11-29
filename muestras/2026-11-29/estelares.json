@@ -7,7 +7,7 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Premier: Everton contra Liverpool. El pronóstico de PICKRIX favorece a Liverpool, con 47 %. Dato clave: entre los dos suman 19 goles en sus últimos cinco. Y ojo: el Over 2.5 sale con 63 %.",
+   "text": "Arrancamos con un partidazo en la Premier: Everton contra Liverpool. El pronóstico de PICKRIX: gana Liverpool, con 47 %. Dato clave: entre los dos suman 19 goles en sus últimos cinco. Y ojo: el Over 2.5 sale con 63 %.",
    "highlights": [
     "Everton",
     "Liverpool",
@@ -16,7 +16,7 @@
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Liverpool, con 47 %.",
+     "El pronóstico de PICKRIX: gana Liverpool, con 47 %.",
      "Dato clave: entre los dos suman 19 goles en sus últimos cinco.",
      "Y ojo: el Over 2.5 sale con 63 %."
     ],
@@ -37,7 +37,7 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Seguimos en la Premier: Sunderland contra Tottenham. El pronóstico de PICKRIX: duelo parejo, 32 % para Sunderland, 30 % de empate y 38 % para Tottenham. La clave: Tottenham ganó cuatro de sus últimos cinco; Sunderland, uno. Pinta cerrado: el Under 2.5 sale con 66 %.",
+   "text": "Seguimos en la Premier: Sunderland contra Tottenham. Duelo parejo: 32 % para Sunderland, 30 % de empate y 38 % para Tottenham. Aun así, el pronóstico de PICKRIX se inclina por Tottenham. La clave: Tottenham ganó cuatro de sus últimos cinco; Sunderland, uno. Pinta cerrado: el Under 2.5 sale con 66 %.",
    "highlights": [
     "Sunderland",
     "Tottenham",
@@ -47,7 +47,7 @@
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX: duelo parejo, 32 % para Sunderland, 30 % de empate y 38 % para Tottenham.",
+     "Duelo parejo: 32 % para Sunderland, 30 % de empate y 38 % para Tottenham. Aun así, el pronóstico de PICKRIX se inclina por Tottenham.",
      "La clave: Tottenham ganó cuatro de sus últimos cinco; Sunderland, uno.",
      "Pinta cerrado: el Under 2.5 sale con 66 %."
     ],
@@ -69,7 +69,7 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en la Premier: Arsenal contra Manchester City. El pronóstico de PICKRIX favorece a Arsenal, con 54 %. La clave: Arsenal ganó tres de sus últimos cinco; Manchester City, uno. Y ojo: el Over 2.5 sale con 58 %.",
+   "text": "Ojo con este duelo en la Premier: Arsenal contra Manchester City. El pronóstico de PICKRIX: gana Arsenal, con 54 %. La clave: Arsenal ganó tres de sus últimos cinco; Manchester City, uno. Y ojo: el Over 2.5 sale con 58 %.",
    "highlights": [
     "Arsenal",
     "Manchester City",
@@ -78,7 +78,7 @@
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Arsenal, con 54 %.",
+     "El pronóstico de PICKRIX: gana Arsenal, con 54 %.",
      "La clave: Arsenal ganó tres de sus últimos cinco; Manchester City, uno.",
      "Y ojo: el Over 2.5 sale con 58 %."
     ],
@@ -99,7 +99,7 @@
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Aquí los números se ponen interesantes en la Liga MX: Chivas contra Pachuca. El pronóstico de PICKRIX: duelo parejo, 37 % para Chivas, 25 % de empate y 37 % para Pachuca. La clave: Pachuca ganó sus últimos cinco; Chivas, tres.",
+   "text": "Aquí los números se ponen interesantes en la Liga MX: Chivas contra Pachuca. Duelo parejo: 37 % para Chivas, 25 % de empate y 37 % para Pachuca. Aun así, el pronóstico de PICKRIX se inclina por Chivas. La clave: Pachuca ganó sus últimos cinco; Chivas, tres.",
    "highlights": [
     "Chivas",
     "Pachuca",
@@ -108,7 +108,7 @@
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX: duelo parejo, 37 % para Chivas, 25 % de empate y 37 % para Pachuca.",
+     "Duelo parejo: 37 % para Chivas, 25 % de empate y 37 % para Pachuca. Aun así, el pronóstico de PICKRIX se inclina por Chivas.",
      "La clave: Pachuca ganó sus últimos cinco; Chivas, tres."
     ],
     "highlights": [
@@ -128,7 +128,7 @@
   {
    "id": "match-5",
    "matchIndex": 4,
-   "text": "Y cerramos con todo en la Liga MX: Cruz Azul contra León. El pronóstico de PICKRIX favorece a Cruz Azul, con 61 %. La clave: Cruz Azul ganó cuatro de sus últimos cinco; León, uno. Y ojo: el Over 2.5 sale con 66 %.",
+   "text": "Y cerramos con todo en la Liga MX: Cruz Azul contra León. El pronóstico de PICKRIX: gana Cruz Azul, con 61 %. La clave: Cruz Azul ganó cuatro de sus últimos cinco; León, uno. Y ojo: el Over 2.5 sale con 66 %.",
    "highlights": [
     "Cruz Azul",
     "León",
@@ -137,7 +137,7 @@
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Cruz Azul, con 61 %.",
+     "El pronóstico de PICKRIX: gana Cruz Azul, con 61 %.",
      "La clave: Cruz Azul ganó cuatro de sus últimos cinco; León, uno.",
      "Y ojo: el Over 2.5 sale con 66 %."
     ],
@@ -806,7 +806,6 @@
  "check": {
   "ok": false,
   "problems": [
-   "long:match-1",
    "long:match-2",
    "long:match-3",
    "long:match-4",
