@@ -7,29 +7,50 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Serie A: Lecce contra Atalanta. El pronóstico de PICKRIX favorece a Atalanta, con 45 %. La clave: Atalanta ganó dos de sus últimos cinco; Lecce, ninguno. Y ojo: el Over 2.5 sale con 67 %.",
+   "text": "Arrancamos con un partidazo en la Serie A: Lecce contra Atalanta. Atalanta ganó dos de sus últimos cinco; Lecce, ninguno. El pronóstico de PICKRIX: gana Atalanta, con 45 %. Doble oportunidad: Atalanta o empate, con 67 %. Y el combinado: ambos marcan y Over 2.5, con 57 %.",
    "highlights": [
     "Lecce",
     "Atalanta",
     "45 %",
-    "Over 2.5"
+    "67 %",
+    "57 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Atalanta, con 45 %.",
-     "La clave: Atalanta ganó dos de sus últimos cinco; Lecce, ninguno.",
-     "Y ojo: el Over 2.5 sale con 67 %."
+     "Atalanta ganó dos de sus últimos cinco; Lecce, ninguno.",
+     "El pronóstico de PICKRIX: gana Atalanta, con 45 %.",
+     "Doble oportunidad: Atalanta o empate, con 67 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 57 %."
     ],
     "highlights": [
      "Lecce",
      "Atalanta",
      "45 %",
-     "Over 2.5"
+     "67 %",
+     "57 %"
     ],
     "favorite": "Atalanta",
     "top": {
      "key": "away",
      "p": 45
+    },
+    "picks": {
+     "result": {
+      "team": "Atalanta",
+      "side": "away",
+      "p": 45,
+      "clear": true
+     },
+     "dc": {
+      "label": "Atalanta o empate",
+      "code": "X2",
+      "p": 67
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 57,
+      "combo": true
+     }
     },
     "xgTotal": 3.4
    }
@@ -37,29 +58,50 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Seguimos en la Serie A: Cagliari contra Milan. El pronóstico de PICKRIX favorece a Milan, con 51 %. La clave: Milan ganó cuatro de sus últimos cinco; Cagliari, uno. Y ojo: el Over 2.5 sale con 59 %.",
+   "text": "Seguimos en la Serie A: Cagliari contra Milan. Milan ganó cuatro de sus últimos cinco; Cagliari, uno. El pronóstico de PICKRIX: gana Milan, con 51 %. Doble oportunidad: Milan o empate, con 74 %. Y en goles: ambos marcan, con 60 %.",
    "highlights": [
     "Cagliari",
     "Milan",
     "51 %",
-    "Over 2.5"
+    "74 %",
+    "60 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Milan, con 51 %.",
-     "La clave: Milan ganó cuatro de sus últimos cinco; Cagliari, uno.",
-     "Y ojo: el Over 2.5 sale con 59 %."
+     "Milan ganó cuatro de sus últimos cinco; Cagliari, uno.",
+     "El pronóstico de PICKRIX: gana Milan, con 51 %.",
+     "Doble oportunidad: Milan o empate, con 74 %.",
+     "Y en goles: ambos marcan, con 60 %."
     ],
     "highlights": [
      "Cagliari",
      "Milan",
      "51 %",
-     "Over 2.5"
+     "74 %",
+     "60 %"
     ],
     "favorite": "Milan",
     "top": {
      "key": "away",
      "p": 51
+    },
+    "picks": {
+     "result": {
+      "team": "Milan",
+      "side": "away",
+      "p": 51,
+      "clear": true
+     },
+     "dc": {
+      "label": "Milan o empate",
+      "code": "X2",
+      "p": 74
+     },
+     "goals": {
+      "label": "ambos marcan",
+      "p": 60,
+      "combo": false
+     }
     },
     "xgTotal": 3.1
    }
@@ -67,26 +109,50 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en LaLiga: Espanyol contra Getafe. El pronóstico de PICKRIX favorece a Espanyol, con 50 %. Llegan con forma parecida: Espanyol ganó dos de sus últimos cinco y Getafe, uno.",
+   "text": "Ojo con este duelo en LaLiga: Espanyol contra Getafe. Llegan parejos: Espanyol ganó dos de sus últimos cinco y Getafe, uno. El pronóstico de PICKRIX: gana Espanyol, con 50 %. Doble oportunidad: Espanyol o empate, con 76 %. Y en goles: Under 2.5, con 57 %.",
    "highlights": [
     "Espanyol",
     "Getafe",
-    "50 %"
+    "50 %",
+    "76 %",
+    "57 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Espanyol, con 50 %.",
-     "Llegan con forma parecida: Espanyol ganó dos de sus últimos cinco y Getafe, uno."
+     "Llegan parejos: Espanyol ganó dos de sus últimos cinco y Getafe, uno.",
+     "El pronóstico de PICKRIX: gana Espanyol, con 50 %.",
+     "Doble oportunidad: Espanyol o empate, con 76 %.",
+     "Y en goles: Under 2.5, con 57 %."
     ],
     "highlights": [
      "Espanyol",
      "Getafe",
-     "50 %"
+     "50 %",
+     "76 %",
+     "57 %"
     ],
     "favorite": "Espanyol",
     "top": {
      "key": "home",
      "p": 50
+    },
+    "picks": {
+     "result": {
+      "team": "Espanyol",
+      "side": "home",
+      "p": 50,
+      "clear": true
+     },
+     "dc": {
+      "label": "Espanyol o empate",
+      "code": "1X",
+      "p": 76
+     },
+     "goals": {
+      "label": "Under 2.5",
+      "p": 57,
+      "combo": false
+     }
     },
     "xgTotal": 2.4
    }
@@ -94,29 +160,50 @@
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Aquí los números se ponen interesantes en la Liga de Portugal: Benfica contra Famalicao. El pronóstico de PICKRIX favorece a Benfica, con 54 %. La clave: Benfica ganó cuatro de sus últimos cinco; Famalicao, dos. Y ojo: el Over 2.5 sale con 64 %.",
+   "text": "Aquí los números se ponen interesantes en la Liga de Portugal: Benfica contra Famalicao. Benfica ganó cuatro de sus últimos cinco; Famalicao, dos. El pronóstico de PICKRIX: gana Benfica, con 54 %. Doble oportunidad: Benfica o empate, con 76 %. Y el combinado: ambos marcan y Over 2.5, con 53 %.",
    "highlights": [
     "Benfica",
     "Famalicao",
     "54 %",
-    "Over 2.5"
+    "76 %",
+    "53 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Benfica, con 54 %.",
-     "La clave: Benfica ganó cuatro de sus últimos cinco; Famalicao, dos.",
-     "Y ojo: el Over 2.5 sale con 64 %."
+     "Benfica ganó cuatro de sus últimos cinco; Famalicao, dos.",
+     "El pronóstico de PICKRIX: gana Benfica, con 54 %.",
+     "Doble oportunidad: Benfica o empate, con 76 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 53 %."
     ],
     "highlights": [
      "Benfica",
      "Famalicao",
      "54 %",
-     "Over 2.5"
+     "76 %",
+     "53 %"
     ],
     "favorite": "Benfica",
     "top": {
      "key": "home",
      "p": 54
+    },
+    "picks": {
+     "result": {
+      "team": "Benfica",
+      "side": "home",
+      "p": 54,
+      "clear": true
+     },
+     "dc": {
+      "label": "Benfica o empate",
+      "code": "1X",
+      "p": 76
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 53,
+      "combo": true
+     }
     },
     "xgTotal": 3.3
    }
@@ -124,29 +211,50 @@
   {
    "id": "match-5",
    "matchIndex": 4,
-   "text": "Y cerramos con todo en la Liga de Portugal: Casa Pia contra Braga. El pronóstico de PICKRIX favorece a Braga, con 52 %. La clave: Braga ganó cuatro de sus últimos cinco; Casa Pia, dos. Pinta cerrado: el Under 2.5 sale con 69 %.",
+   "text": "Y cerramos con todo en la Liga de Portugal: Casa Pia contra Braga. Braga ganó cuatro de sus últimos cinco; Casa Pia, dos. El pronóstico de PICKRIX: gana Braga, con 52 %. Doble oportunidad: Braga o empate, con 81 %. Y el combinado: que no anoten ambos y Under 2.5, con 57 %.",
    "highlights": [
     "Casa Pia",
     "Braga",
     "52 %",
-    "Under 2.5"
+    "81 %",
+    "57 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Braga, con 52 %.",
-     "La clave: Braga ganó cuatro de sus últimos cinco; Casa Pia, dos.",
-     "Pinta cerrado: el Under 2.5 sale con 69 %."
+     "Braga ganó cuatro de sus últimos cinco; Casa Pia, dos.",
+     "El pronóstico de PICKRIX: gana Braga, con 52 %.",
+     "Doble oportunidad: Braga o empate, con 81 %.",
+     "Y el combinado: que no anoten ambos y Under 2.5, con 57 %."
     ],
     "highlights": [
      "Casa Pia",
      "Braga",
      "52 %",
-     "Under 2.5"
+     "81 %",
+     "57 %"
     ],
     "favorite": "Braga",
     "top": {
      "key": "away",
      "p": 52
+    },
+    "picks": {
+     "result": {
+      "team": "Braga",
+      "side": "away",
+      "p": 52,
+      "clear": true
+     },
+     "dc": {
+      "label": "Braga o empate",
+      "code": "X2",
+      "p": 81
+     },
+     "goals": {
+      "label": "que no anoten ambos y Under 2.5",
+      "p": 57,
+      "combo": true
+     }
     },
     "xgTotal": 2
    }
@@ -800,11 +908,7 @@
   }
  ],
  "check": {
-  "ok": false,
-  "problems": [
-   "long:match-1",
-   "long:match-4",
-   "long:match-5"
-  ]
+  "ok": true,
+  "problems": []
  }
 }

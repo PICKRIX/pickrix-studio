@@ -7,31 +7,50 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Superliga de Turquía: Göztepe contra Trabzonspor. El pronóstico de PICKRIX: duelo parejo, 40 % para Göztepe, 24 % de empate y 36 % para Trabzonspor. Llegan con forma parecida: Göztepe ganó cuatro de sus últimos cinco y Trabzonspor, tres. Y ojo: el Over 2.5 sale con 60 %.",
+   "text": "Arrancamos con un partidazo en la Superliga de Turquía: Göztepe contra Trabzonspor. Llegan parejos: Göztepe ganó cuatro de sus últimos cinco y Trabzonspor, tres. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Göztepe, con 40 %. Doble oportunidad: Göztepe o empate, con 64 %. Y el combinado: ambos marcan y Over 2.5, con 51 %.",
    "highlights": [
     "Göztepe",
     "Trabzonspor",
     "40 %",
-    "36 %",
-    "Over 2.5"
+    "64 %",
+    "51 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX: duelo parejo, 40 % para Göztepe, 24 % de empate y 36 % para Trabzonspor.",
-     "Llegan con forma parecida: Göztepe ganó cuatro de sus últimos cinco y Trabzonspor, tres.",
-     "Y ojo: el Over 2.5 sale con 60 %."
+     "Llegan parejos: Göztepe ganó cuatro de sus últimos cinco y Trabzonspor, tres.",
+     "Duelo parejo, pero el pronóstico de PICKRIX se inclina por Göztepe, con 40 %.",
+     "Doble oportunidad: Göztepe o empate, con 64 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 51 %."
     ],
     "highlights": [
      "Göztepe",
      "Trabzonspor",
      "40 %",
-     "36 %",
-     "Over 2.5"
+     "64 %",
+     "51 %"
     ],
     "favorite": "Göztepe",
     "top": {
      "key": "home",
      "p": 40
+    },
+    "picks": {
+     "result": {
+      "team": "Göztepe",
+      "side": "home",
+      "p": 40,
+      "clear": false
+     },
+     "dc": {
+      "label": "Göztepe o empate",
+      "code": "1X",
+      "p": 64
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 51,
+      "combo": true
+     }
     },
     "xgTotal": 3.1
    }
@@ -39,31 +58,50 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Y cerramos con todo en la Superliga de Turquía: Beşiktaş contra Galatasaray. El pronóstico de PICKRIX: duelo parejo, 38 % para Beşiktaş, 22 % de empate y 40 % para Galatasaray. La clave: Galatasaray ganó sus últimos cinco; Beşiktaş, tres. Y ojo: el Over 2.5 sale con 67 %.",
+   "text": "Y cerramos con todo en la Superliga de Turquía: Beşiktaş contra Galatasaray. Galatasaray ganó sus últimos cinco; Beşiktaş, tres. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Galatasaray, con 40 %. Doble oportunidad: Galatasaray o empate, con 62 %. Y el combinado: ambos marcan y Over 2.5, con 58 %.",
    "highlights": [
     "Beşiktaş",
     "Galatasaray",
-    "38 %",
     "40 %",
-    "Over 2.5"
+    "62 %",
+    "58 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX: duelo parejo, 38 % para Beşiktaş, 22 % de empate y 40 % para Galatasaray.",
-     "La clave: Galatasaray ganó sus últimos cinco; Beşiktaş, tres.",
-     "Y ojo: el Over 2.5 sale con 67 %."
+     "Galatasaray ganó sus últimos cinco; Beşiktaş, tres.",
+     "Duelo parejo, pero el pronóstico de PICKRIX se inclina por Galatasaray, con 40 %.",
+     "Doble oportunidad: Galatasaray o empate, con 62 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 58 %."
     ],
     "highlights": [
      "Beşiktaş",
      "Galatasaray",
-     "38 %",
      "40 %",
-     "Over 2.5"
+     "62 %",
+     "58 %"
     ],
     "favorite": "Galatasaray",
     "top": {
      "key": "away",
      "p": 40
+    },
+    "picks": {
+     "result": {
+      "team": "Galatasaray",
+      "side": "away",
+      "p": 40,
+      "clear": false
+     },
+     "dc": {
+      "label": "Galatasaray o empate",
+      "code": "X2",
+      "p": 62
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 58,
+      "combo": true
+     }
     },
     "xgTotal": 3.5
    }
@@ -332,8 +370,7 @@
  "check": {
   "ok": false,
   "problems": [
-   "long:match-1",
-   "long:match-2"
+   "long:match-1"
   ]
  }
 }
