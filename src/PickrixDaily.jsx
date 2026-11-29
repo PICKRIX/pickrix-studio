@@ -268,6 +268,7 @@ const Analysis=({m,seg,index,total})=>{
  const enter=k=>spring({frame:f-k,fps:FPS,config:{damping:14}});
  const mk=m.markets||{},trend=Number.isFinite(mk.over25)&&mk.over25>=58?['OVER 2.5',mk.over25]:Number.isFinite(mk.under25)&&mk.under25>=58?['UNDER 2.5',mk.under25]:
   Number.isFinite(mk.btts_yes)&&mk.btts_yes>=58?['AMBOS ANOTAN',mk.btts_yes]:null;
+ const pk=seg.analysis?.picks||null;
  const xg=m.expectedGoals&&Number.isFinite(m.expectedGoals.home)?Math.round((m.expectedGoals.home+m.expectedGoals.away)*10)/10:null;
  return (
   <AbsoluteFill>
@@ -310,6 +311,16 @@ const Analysis=({m,seg,index,total})=>{
        <span style={{fontFamily:FONT,fontWeight:800,fontSize:28,color:C.white,whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis',maxWidth:430}}>{n}</span><FormChips rec={r}/>
       </div>))}
     </div>
+    {pk?<div style={{opacity:enter(36),gridColumn:'1 / span 2',background:'rgba(5,9,7,.88)',border:`2px solid ${C.lime}`,borderRadius:24,padding:'16px 24px',boxShadow:'0 0 30px rgba(184,255,44,.18)'}}>
+     <div style={{fontFamily:FONT,fontWeight:900,fontSize:24,color:C.lime,letterSpacing:2}}>PRONÓSTICO PICKRIX</div>
+     {[['RESULTADO',`GANA ${String(pk.result.team).toUpperCase()}`,pk.result.p],['DOBLE OPORTUNIDAD',String(pk.dc.label).toUpperCase(),pk.dc.p],pk.goals&&[pk.goals.combo?'COMBINADO':'GOLES',String(pk.goals.label).replace('que no anoten ambos','NO ANOTAN AMBOS').toUpperCase(),pk.goals.p]].filter(Boolean).map(([k,v,pc],i)=>{
+      const on=cur.includes(String(pc)+' %')||cur.includes(String(pc)+'%');const s=enter(42+i*8);return (
+      <div key={i} style={{display:'flex',alignItems:'center',gap:14,marginTop:10,opacity:s,transform:`translateX(${(1-s)*60}px)`}}>
+       <span style={{width:250,fontFamily:FONT,fontWeight:800,fontSize:21,color:C.muted,letterSpacing:1}}>{k}</span>
+       <span style={{flex:1,fontFamily:FONT,fontWeight:900,fontSize:30,color:on?C.lime:C.white,whiteSpace:'nowrap',overflow:'hidden',textOverflow:'ellipsis'}}>{v}</span>
+       <span style={{fontFamily:FONT,fontWeight:900,fontSize:34,color:C.black,background:on?C.lime:'#d9dfd6',borderRadius:14,padding:'2px 14px',transform:`scale(${on?1.08:1})`}}>{pc}%</span>
+      </div>);})}
+    </div>:<>
     {xg!=null&&<div style={{opacity:enter(40),background:'rgba(5,9,7,.82)',border:'2px solid rgba(184,255,44,.3)',borderRadius:24,padding:'18px 22px'}}>
      <div style={{fontFamily:FONT,fontWeight:800,fontSize:22,color:C.muted,letterSpacing:1.5}}>GOLES ESPERADOS</div>
      <div style={{fontFamily:FONT,fontWeight:900,fontSize:64,color:C.white}}>{xg}</div></div>}
@@ -318,6 +329,7 @@ const Analysis=({m,seg,index,total})=>{
      <div style={{fontFamily:FONT,fontWeight:900,fontSize:38,color:C.lime}}>{trend[0]}</div>
      <div style={{fontFamily:FONT,fontWeight:900,fontSize:40,color:C.white}}>{Math.round(trend[1])}%</div></div>}
    </div>
+    </>}
    {seg.audio&&<Audio src={staticFile(seg.audio)}/>}
    <Subtitles text={seg.text} words={seg.words} frames={frames} highlights={seg.highlights} top={1585}/>
   </AbsoluteFill>
