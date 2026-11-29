@@ -328,8 +328,8 @@ const Analysis=({m,seg,index,total})=>{
      <div style={{fontFamily:FONT,fontWeight:800,fontSize:22,color:C.muted,letterSpacing:1.5}}>TENDENCIA</div>
      <div style={{fontFamily:FONT,fontWeight:900,fontSize:38,color:C.lime}}>{trend[0]}</div>
      <div style={{fontFamily:FONT,fontWeight:900,fontSize:40,color:C.white}}>{Math.round(trend[1])}%</div></div>}
-   </div>
     </>}
+   </div>
    {seg.audio&&<Audio src={staticFile(seg.audio)}/>}
    <Subtitles text={seg.text} words={seg.words} frames={frames} highlights={seg.highlights} top={1585}/>
   </AbsoluteFill>

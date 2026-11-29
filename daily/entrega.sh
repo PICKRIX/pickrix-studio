@@ -8,6 +8,7 @@ BROWSER=${REMOTION_BROWSER:-/opt/pw-browsers/chromium_headless_shell-1243/chrome
 if [ -n "$ED" ]; then NOMBRE=PICKRIX_${ED^^}_$FECHA; VOZ=voz_heygen/$FECHA-$ED; node daily/props.mjs "$FECHA" "--edicion=$ED";
 else NOMBRE=PICKRIX_DAILY_$FECHA; VOZ=voz_heygen/$FECHA; node daily/props.mjs "$FECHA"; fi
 O=out/$NOMBRE; mkdir -p "$O"; P=public/daily/props.json
+rm -f "$O/VIDEO_FINAL.mp4" "$O"/ANALISIS_PARTIDO_0*.png "$O/PORTADA.png"
 npx remotion render src/index.jsx PickrixDaily "$O/VIDEO_FINAL.mp4" --props=$P --codec=h264 --browser-executable="$BROWSER" --concurrency=4 --log=error
 node daily/frames.mjs $P | while read -r nombre cuadro; do
  npx remotion still src/index.jsx PickrixDaily "$O/$nombre.png" --frame="$cuadro" --props=$P --browser-executable="$BROWSER" --log=error
