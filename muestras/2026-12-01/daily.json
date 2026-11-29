@@ -7,29 +7,50 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Champions de Asia: Beijing Guoan contra Ratchaburi. El pronóstico de PICKRIX favorece a Beijing Guoan, con 43 %. Dato curioso: Ratchaburi no ganó en sus últimos cinco; Beijing Guoan, solo uno. Y ojo: el Over 2.5 sale con 70 %.",
+   "text": "Arrancamos con un partidazo en la Champions de Asia: Beijing Guoan contra Ratchaburi. Ratchaburi no ganó en sus últimos cinco; Beijing Guoan, solo uno. El pronóstico de PICKRIX: gana Beijing Guoan, con 43 %. Doble oportunidad: Beijing Guoan o empate, con 65 %. Y el combinado: ambos marcan y Over 2.5, con 61 %.",
    "highlights": [
     "Beijing Guoan",
     "Ratchaburi",
     "43 %",
-    "Over 2.5"
+    "65 %",
+    "61 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Beijing Guoan, con 43 %.",
-     "Dato curioso: Ratchaburi no ganó en sus últimos cinco; Beijing Guoan, solo uno.",
-     "Y ojo: el Over 2.5 sale con 70 %."
+     "Ratchaburi no ganó en sus últimos cinco; Beijing Guoan, solo uno.",
+     "El pronóstico de PICKRIX: gana Beijing Guoan, con 43 %.",
+     "Doble oportunidad: Beijing Guoan o empate, con 65 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 61 %."
     ],
     "highlights": [
      "Beijing Guoan",
      "Ratchaburi",
      "43 %",
-     "Over 2.5"
+     "65 %",
+     "61 %"
     ],
     "favorite": "Beijing Guoan",
     "top": {
      "key": "home",
      "p": 43
+    },
+    "picks": {
+     "result": {
+      "team": "Beijing Guoan",
+      "side": "home",
+      "p": 43,
+      "clear": true
+     },
+     "dc": {
+      "label": "Beijing Guoan o empate",
+      "code": "1X",
+      "p": 65
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 61,
+      "combo": true
+     }
     },
     "xgTotal": 3.6
    }
@@ -37,29 +58,50 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Seguimos en la Champions de Asia: Buriram United contra Kyoto Sanga. El pronóstico de PICKRIX favorece a Buriram United, con 44 %. La clave: Kyoto Sanga ganó cuatro de sus últimos cinco; Buriram United, dos. Y que anoten ambos sale con 59 %.",
+   "text": "Seguimos en la Champions de Asia: Buriram United contra Kyoto Sanga. Kyoto Sanga ganó cuatro de sus últimos cinco; Buriram United, dos. El pronóstico de PICKRIX: gana Buriram United, con 44 %. Doble oportunidad: Buriram United o empate, con 68 %. Y en goles: ambos marcan, con 59 %.",
    "highlights": [
     "Buriram United",
     "Kyoto Sanga",
     "44 %",
-    "ambos"
+    "68 %",
+    "59 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Buriram United, con 44 %.",
-     "La clave: Kyoto Sanga ganó cuatro de sus últimos cinco; Buriram United, dos.",
-     "Y que anoten ambos sale con 59 %."
+     "Kyoto Sanga ganó cuatro de sus últimos cinco; Buriram United, dos.",
+     "El pronóstico de PICKRIX: gana Buriram United, con 44 %.",
+     "Doble oportunidad: Buriram United o empate, con 68 %.",
+     "Y en goles: ambos marcan, con 59 %."
     ],
     "highlights": [
      "Buriram United",
      "Kyoto Sanga",
      "44 %",
-     "ambos"
+     "68 %",
+     "59 %"
     ],
     "favorite": "Buriram United",
     "top": {
      "key": "home",
      "p": 44
+    },
+    "picks": {
+     "result": {
+      "team": "Buriram United",
+      "side": "home",
+      "p": 44,
+      "clear": true
+     },
+     "dc": {
+      "label": "Buriram United o empate",
+      "code": "1X",
+      "p": 68
+     },
+     "goals": {
+      "label": "ambos marcan",
+      "p": 59,
+      "combo": false
+     }
     },
     "xgTotal": 3
    }
@@ -67,29 +109,50 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en la Champions de Asia: Johor contra Daejeon Citizen. El pronóstico de PICKRIX favorece a Johor, con 72 %. Dato clave: entre los dos suman 22 goles en sus últimos cinco. Y ojo: el Over 2.5 sale con 70 %.",
+   "text": "Ojo con este duelo en la Champions de Asia: Johor contra Daejeon Citizen. Entre los dos suman 22 goles en sus últimos cinco. El pronóstico de PICKRIX: gana Johor, con 72 %. Doble oportunidad: Johor o empate, con 88 %. Y el combinado: ambos marcan y Over 2.5, con 52 %.",
    "highlights": [
     "Johor",
     "Daejeon Citizen",
     "72 %",
-    "Over 2.5"
+    "88 %",
+    "52 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Johor, con 72 %.",
-     "Dato clave: entre los dos suman 22 goles en sus últimos cinco.",
-     "Y ojo: el Over 2.5 sale con 70 %."
+     "Entre los dos suman 22 goles en sus últimos cinco.",
+     "El pronóstico de PICKRIX: gana Johor, con 72 %.",
+     "Doble oportunidad: Johor o empate, con 88 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 52 %."
     ],
     "highlights": [
      "Johor",
      "Daejeon Citizen",
      "72 %",
-     "Over 2.5"
+     "88 %",
+     "52 %"
     ],
     "favorite": "Johor",
     "top": {
      "key": "home",
      "p": 72
+    },
+    "picks": {
+     "result": {
+      "team": "Johor",
+      "side": "home",
+      "p": 72,
+      "clear": true
+     },
+     "dc": {
+      "label": "Johor o empate",
+      "code": "1X",
+      "p": 88
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 52,
+      "combo": true
+     }
     },
     "xgTotal": 3.6
    }
@@ -97,31 +160,50 @@
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Y cerramos con todo en la Liga de Colombia: Bucaramanga contra Deportivo Cali. El pronóstico de PICKRIX: duelo parejo, 39 % para Bucaramanga, 28 % de empate y 33 % para Deportivo Cali. La clave: Bucaramanga ganó dos de sus últimos cinco; Deportivo Cali, ninguno. Pinta cerrado: el Under 2.5 sale con 60 %.",
+   "text": "Y cerramos con todo en la Liga de Colombia: Bucaramanga contra Deportivo Cali. Bucaramanga ganó dos de sus últimos cinco; Deportivo Cali, ninguno. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Bucaramanga, con 39 %. Doble oportunidad: Bucaramanga o empate, con 67 %. Y en goles: Under 2.5, con 60 %.",
    "highlights": [
     "Bucaramanga",
     "Deportivo Cali",
     "39 %",
-    "33 %",
-    "Under 2.5"
+    "67 %",
+    "60 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX: duelo parejo, 39 % para Bucaramanga, 28 % de empate y 33 % para Deportivo Cali.",
-     "La clave: Bucaramanga ganó dos de sus últimos cinco; Deportivo Cali, ninguno.",
-     "Pinta cerrado: el Under 2.5 sale con 60 %."
+     "Bucaramanga ganó dos de sus últimos cinco; Deportivo Cali, ninguno.",
+     "Duelo parejo, pero el pronóstico de PICKRIX se inclina por Bucaramanga, con 39 %.",
+     "Doble oportunidad: Bucaramanga o empate, con 67 %.",
+     "Y en goles: Under 2.5, con 60 %."
     ],
     "highlights": [
      "Bucaramanga",
      "Deportivo Cali",
      "39 %",
-     "33 %",
-     "Under 2.5"
+     "67 %",
+     "60 %"
     ],
     "favorite": "Bucaramanga",
     "top": {
      "key": "home",
      "p": 39
+    },
+    "picks": {
+     "result": {
+      "team": "Bucaramanga",
+      "side": "home",
+      "p": 39,
+      "clear": false
+     },
+     "dc": {
+      "label": "Bucaramanga o empate",
+      "code": "1X",
+      "p": 67
+     },
+     "goals": {
+      "label": "Under 2.5",
+      "p": 60,
+      "combo": false
+     }
     },
     "xgTotal": 2.3
    }
@@ -646,12 +728,7 @@
   }
  ],
  "check": {
-  "ok": false,
-  "problems": [
-   "long:match-1",
-   "long:match-2",
-   "long:match-3",
-   "long:match-4"
-  ]
+  "ok": true,
+  "problems": []
  }
 }

@@ -7,26 +7,50 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Champions de Asia: Kashiwa Reysol contra Công An Nhân Dân. El pronóstico de PICKRIX favorece a Kashiwa Reysol, con 53 %. La clave: Kashiwa Reysol ganó cuatro de sus últimos cinco; Công An Nhân Dân, dos.",
+   "text": "Arrancamos con un partidazo en la Champions de Asia: Kashiwa Reysol contra Công An Nhân Dân. Kashiwa Reysol ganó cuatro de sus últimos cinco; Công An Nhân Dân, dos. El pronóstico de PICKRIX: gana Kashiwa Reysol, con 53 %. Doble oportunidad: Kashiwa Reysol o empate, con 76 %. Y en goles: ambos marcan, con 57 %.",
    "highlights": [
     "Kashiwa Reysol",
     "Công An Nhân Dân",
-    "53 %"
+    "53 %",
+    "76 %",
+    "57 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Kashiwa Reysol, con 53 %.",
-     "La clave: Kashiwa Reysol ganó cuatro de sus últimos cinco; Công An Nhân Dân, dos."
+     "Kashiwa Reysol ganó cuatro de sus últimos cinco; Công An Nhân Dân, dos.",
+     "El pronóstico de PICKRIX: gana Kashiwa Reysol, con 53 %.",
+     "Doble oportunidad: Kashiwa Reysol o empate, con 76 %.",
+     "Y en goles: ambos marcan, con 57 %."
     ],
     "highlights": [
      "Kashiwa Reysol",
      "Công An Nhân Dân",
-     "53 %"
+     "53 %",
+     "76 %",
+     "57 %"
     ],
     "favorite": "Kashiwa Reysol",
     "top": {
      "key": "home",
      "p": 53
+    },
+    "picks": {
+     "result": {
+      "team": "Kashiwa Reysol",
+      "side": "home",
+      "p": 53,
+      "clear": true
+     },
+     "dc": {
+      "label": "Kashiwa Reysol o empate",
+      "code": "1X",
+      "p": 76
+     },
+     "goals": {
+      "label": "ambos marcan",
+      "p": 57,
+      "combo": false
+     }
     },
     "xgTotal": 2.9
    }
@@ -34,29 +58,50 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Seguimos en la Champions de Asia: Pohang Steelers contra SHANGHAI SIPG. El pronóstico de PICKRIX favorece a SHANGHAI SIPG, con 60 %. La clave: SHANGHAI SIPG ganó cuatro de sus últimos cinco; Pohang Steelers, ninguno. Y ojo: el Over 2.5 sale con 74 %.",
+   "text": "Seguimos en la Champions de Asia: Pohang Steelers contra SHANGHAI SIPG. SHANGHAI SIPG ganó cuatro de sus últimos cinco; Pohang Steelers, ninguno. El pronóstico de PICKRIX: gana SHANGHAI SIPG, con 60 %. Doble oportunidad: SHANGHAI SIPG o empate, con 79 %. Y el combinado: ambos marcan y Over 2.5, con 62 %.",
    "highlights": [
     "Pohang Steelers",
     "SHANGHAI SIPG",
     "60 %",
-    "Over 2.5"
+    "79 %",
+    "62 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a SHANGHAI SIPG, con 60 %.",
-     "La clave: SHANGHAI SIPG ganó cuatro de sus últimos cinco; Pohang Steelers, ninguno.",
-     "Y ojo: el Over 2.5 sale con 74 %."
+     "SHANGHAI SIPG ganó cuatro de sus últimos cinco; Pohang Steelers, ninguno.",
+     "El pronóstico de PICKRIX: gana SHANGHAI SIPG, con 60 %.",
+     "Doble oportunidad: SHANGHAI SIPG o empate, con 79 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 62 %."
     ],
     "highlights": [
      "Pohang Steelers",
      "SHANGHAI SIPG",
      "60 %",
-     "Over 2.5"
+     "79 %",
+     "62 %"
     ],
     "favorite": "SHANGHAI SIPG",
     "top": {
      "key": "away",
      "p": 60
+    },
+    "picks": {
+     "result": {
+      "team": "SHANGHAI SIPG",
+      "side": "away",
+      "p": 60,
+      "clear": true
+     },
+     "dc": {
+      "label": "SHANGHAI SIPG o empate",
+      "code": "X2",
+      "p": 79
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 62,
+      "combo": true
+     }
     },
     "xgTotal": 3.8
    }
@@ -64,29 +109,50 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en la Champions de Asia: Vissel Kobe contra Newcastle Jets. El pronóstico de PICKRIX favorece a Vissel Kobe, con 63 %. Dato curioso: Newcastle Jets no ganó en sus últimos cinco; Vissel Kobe, solo uno. Y ojo: el Over 2.5 sale con 73 %.",
+   "text": "Ojo con este duelo en la Champions de Asia: Vissel Kobe contra Newcastle Jets. Newcastle Jets no ganó en sus últimos cinco; Vissel Kobe, solo uno. El pronóstico de PICKRIX: gana Vissel Kobe, con 63 %. Doble oportunidad: Vissel Kobe o empate, con 81 %. Y el combinado: ambos marcan y Over 2.5, con 59 %.",
    "highlights": [
     "Vissel Kobe",
     "Newcastle Jets",
     "63 %",
-    "Over 2.5"
+    "81 %",
+    "59 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Vissel Kobe, con 63 %.",
-     "Dato curioso: Newcastle Jets no ganó en sus últimos cinco; Vissel Kobe, solo uno.",
-     "Y ojo: el Over 2.5 sale con 73 %."
+     "Newcastle Jets no ganó en sus últimos cinco; Vissel Kobe, solo uno.",
+     "El pronóstico de PICKRIX: gana Vissel Kobe, con 63 %.",
+     "Doble oportunidad: Vissel Kobe o empate, con 81 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 59 %."
     ],
     "highlights": [
      "Vissel Kobe",
      "Newcastle Jets",
      "63 %",
-     "Over 2.5"
+     "81 %",
+     "59 %"
     ],
     "favorite": "Vissel Kobe",
     "top": {
      "key": "home",
      "p": 63
+    },
+    "picks": {
+     "result": {
+      "team": "Vissel Kobe",
+      "side": "home",
+      "p": 63,
+      "clear": true
+     },
+     "dc": {
+      "label": "Vissel Kobe o empate",
+      "code": "1X",
+      "p": 81
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 59,
+      "combo": true
+     }
     },
     "xgTotal": 3.8
    }
@@ -94,29 +160,50 @@
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Aquí los números se ponen interesantes en la Premier: Coventry contra Ipswich. El pronóstico de PICKRIX favorece a Coventry, con 45 %. La clave: Coventry ganó dos de sus últimos cinco; Ipswich, ninguno. Y ojo: el Over 2.5 sale con 67 %.",
+   "text": "Aquí los números se ponen interesantes en la Premier: Coventry contra Ipswich. Coventry ganó dos de sus últimos cinco; Ipswich, ninguno. El pronóstico de PICKRIX: gana Coventry, con 45 %. Doble oportunidad: Coventry o empate, con 68 %. Y el combinado: ambos marcan y Over 2.5, con 58 %.",
    "highlights": [
     "Coventry",
     "Ipswich",
     "45 %",
-    "Over 2.5"
+    "68 %",
+    "58 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a Coventry, con 45 %.",
-     "La clave: Coventry ganó dos de sus últimos cinco; Ipswich, ninguno.",
-     "Y ojo: el Over 2.5 sale con 67 %."
+     "Coventry ganó dos de sus últimos cinco; Ipswich, ninguno.",
+     "El pronóstico de PICKRIX: gana Coventry, con 45 %.",
+     "Doble oportunidad: Coventry o empate, con 68 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 58 %."
     ],
     "highlights": [
      "Coventry",
      "Ipswich",
      "45 %",
-     "Over 2.5"
+     "68 %",
+     "58 %"
     ],
     "favorite": "Coventry",
     "top": {
      "key": "home",
      "p": 45
+    },
+    "picks": {
+     "result": {
+      "team": "Coventry",
+      "side": "home",
+      "p": 45,
+      "clear": true
+     },
+     "dc": {
+      "label": "Coventry o empate",
+      "code": "1X",
+      "p": 68
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 58,
+      "combo": true
+     }
     },
     "xgTotal": 3.5
    }
@@ -124,29 +211,50 @@
   {
    "id": "match-5",
    "matchIndex": 4,
-   "text": "Y cerramos con todo en la Liga de Colombia: America de Cali contra Millonarios. El pronóstico de PICKRIX favorece a America de Cali, con 42 %. Llegan con forma parecida: America de Cali ganó dos de sus últimos cinco y Millonarios, dos. Pinta cerrado: el Under 2.5 sale con 65 %.",
+   "text": "Y cerramos con todo en la Liga de Colombia: America de Cali contra Millonarios. Llegan parejos: America de Cali ganó dos de sus últimos cinco y Millonarios, dos. El pronóstico de PICKRIX: gana America de Cali, con 42 %. Doble oportunidad: America de Cali o empate, con 71 %. Y el combinado: que no anoten ambos y Under 2.5, con 52 %.",
    "highlights": [
     "America de Cali",
     "Millonarios",
     "42 %",
-    "Under 2.5"
+    "71 %",
+    "52 %"
    ],
    "analysis": {
     "facts": [
-     "El pronóstico de PICKRIX favorece a America de Cali, con 42 %.",
-     "Llegan con forma parecida: America de Cali ganó dos de sus últimos cinco y Millonarios, dos.",
-     "Pinta cerrado: el Under 2.5 sale con 65 %."
+     "Llegan parejos: America de Cali ganó dos de sus últimos cinco y Millonarios, dos.",
+     "El pronóstico de PICKRIX: gana America de Cali, con 42 %.",
+     "Doble oportunidad: America de Cali o empate, con 71 %.",
+     "Y el combinado: que no anoten ambos y Under 2.5, con 52 %."
     ],
     "highlights": [
      "America de Cali",
      "Millonarios",
      "42 %",
-     "Under 2.5"
+     "71 %",
+     "52 %"
     ],
     "favorite": "America de Cali",
     "top": {
      "key": "home",
      "p": 42
+    },
+    "picks": {
+     "result": {
+      "team": "America de Cali",
+      "side": "home",
+      "p": 42,
+      "clear": true
+     },
+     "dc": {
+      "label": "America de Cali o empate",
+      "code": "1X",
+      "p": 71
+     },
+     "goals": {
+      "label": "que no anoten ambos y Under 2.5",
+      "p": 52,
+      "combo": true
+     }
     },
     "xgTotal": 2.1
    }
@@ -803,9 +911,7 @@
   "ok": false,
   "problems": [
    "long:match-1",
-   "long:match-2",
    "long:match-3",
-   "long:match-4",
    "long:match-5"
   ]
  }
