@@ -38,29 +38,39 @@ const SPOKEN={'club brugge kv':'Brujas','club brugge':'Brujas','bayern münchen'
 export const shortTeam=t=>SPOKEN[String(t).toLowerCase()]||String(t).replace(/^(FC|CF|AC|AS|SS|SC|CD|Club|Real Club)\s+/i,'').replace(/\s+(FC|CF|SC|KV)$/i,'');
 const nWord=n=>['ninguno','uno','dos','tres','cuatro','cinco'][n]??String(n);
 
-/** Elige 2–3 datos que de verdad explican la tendencia del partido (≈ 35–45 palabras). */
+/** Pronóstico PICKRIX por mercado: resultado final, doble oportunidad y el mercado de goles más probable
+ *  (Over/Under 2.5, ambos marcan o el combinado ambos marcan + Over/Under). */
+export function marketPicks(m){
+ const p=m.oneXtwo,mk=m.markets||{},H=shortTeam(m.home),A=shortTeam(m.away);
+ const homeWins=p.home>=p.away,w=homeWins?H:A,pw=homeWins?p.home:p.away,po=homeWins?p.away:p.home;
+ const result={team:w,side:homeWins?'home':'away',p:pct(pw),clear:pw-Math.max(po,p.draw)>=8};
+ const dc={label:`${w} o empate`,code:homeWins?'1X':'X2',p:pct(pw+p.draw)};
+ const ok=v=>Number.isFinite(v);
+ const singles=[['Over 2.5',mk.over25],['Under 2.5',mk.under25],['ambos marcan',mk.btts_yes],['que no anoten ambos',mk.btts_no]].filter(([,v])=>ok(v)).sort((a,b)=>b[1]-a[1]);
+ const combos=[['ambos marcan y Over 2.5',mk.bo_yes_over],['que no anoten ambos y Under 2.5',mk.bo_no_under]].filter(([,v])=>ok(v)).sort((a,b)=>b[1]-a[1]);
+ const goals=combos[0]&&combos[0][1]>=50?{label:combos[0][0],p:pct(combos[0][1]),combo:true}:singles[0]?{label:singles[0][0],p:pct(singles[0][1]),combo:false}:null;
+ return {result,dc,goals};
+}
+
+/** Guion de cada partido: un dato de forma + el pronóstico de PICKRIX en sus mercados (≈ 40–50 palabras). */
 export function analyze(m){
  const p=m.oneXtwo,H=shortTeam(m.home),A=shortTeam(m.away);
- const entries=[['home',p.home],['draw',p.draw],['away',p.away]].sort((a,b)=>b[1]-a[1]);
- const [topKey,topP]=entries[0],gap=topP-entries[1][1];
- const fav=topKey==='home'?H:topKey==='away'?A:null;
  const hr=m.homeRecent||[],ar=m.awayRecent||[];
  const facts=[],highlights=[H,A];
- if(fav&&gap>=8){facts.push(`El pronóstico de PICKRIX: gana ${fav}, con ${pct(topP)} %.`);highlights.push(`${pct(topP)} %`);}
- else{{const w=p.home>=p.away?H:A;facts.push(`Duelo parejo: ${pct(p.home)} % para ${H}, ${pct(p.draw)} % de empate y ${pct(p.away)} % para ${A}. Aun así, el pronóstico de PICKRIX se inclina por ${w}.`);}highlights.push(`${pct(p.home)} %`,`${pct(p.away)} %`);}
  if(hr.length>=4&&ar.length>=4){
   const wh=wins(hr),wa=wins(ar);
-  if(Math.abs(wh-wa)>=2){const [t,w,o,wo]=wh>wa?[H,wh,A,wa]:[A,wa,H,wh];facts.push(w===5?`La clave: ${t} ganó sus últimos cinco; ${o}, ${nWord(wo)}.`:`La clave: ${t} ganó ${nWord(w)} de sus últimos cinco; ${o}, ${nWord(wo)}.`);}
-  else if(gf(hr)+gf(ar)>=16)facts.push(`Dato clave: entre los dos suman ${gf(hr)+gf(ar)} goles en sus últimos cinco.`);
-  else if((wh===0)!==(wa===0)){const [z,o,wo]=wh===0?[H,A,wa]:[A,H,wh];facts.push(`Dato curioso: ${z} no ganó en sus últimos cinco; ${o}, ${wo===1?'solo uno':nWord(wo)}.`);}
-  else facts.push(wh===0&&wa===0?`Dato curioso: ninguno de los dos ganó en sus últimos cinco.`:`Llegan con forma parecida: ${H} ganó ${nWord(wh)} de sus últimos cinco y ${A}, ${nWord(wa)}.`);
+  if(Math.abs(wh-wa)>=2){const [t,w,o,wo]=wh>wa?[H,wh,A,wa]:[A,wa,H,wh];facts.push(w===5?`${t} ganó sus últimos cinco; ${o}, ${nWord(wo)}.`:`${t} ganó ${nWord(w)} de sus últimos cinco; ${o}, ${nWord(wo)}.`);}
+  else if(gf(hr)+gf(ar)>=16)facts.push(`Entre los dos suman ${gf(hr)+gf(ar)} goles en sus últimos cinco.`);
+  else if((wh===0)!==(wa===0)){const [z,o,wo]=wh===0?[H,A,wa]:[A,H,wh];facts.push(`${z} no ganó en sus últimos cinco; ${o}, ${wo===1?'solo uno':nWord(wo)}.`);}
+  else facts.push(wh===0&&wa===0?`Ninguno de los dos ganó en sus últimos cinco.`:`Llegan parejos: ${H} ganó ${nWord(wh)} de sus últimos cinco y ${A}, ${nWord(wa)}.`);
  }
- const mk=m.markets||{},xg=m.expectedGoals;
- const total=xg&&Number.isFinite(xg.home)&&Number.isFinite(xg.away)?Math.round((xg.home+xg.away)*10)/10:null;
- if(Number.isFinite(mk.over25)&&mk.over25>=58){facts.push(`Y ojo: el Over 2.5 sale con ${pct(mk.over25)} %.`);highlights.push('Over 2.5');}
- else if(Number.isFinite(mk.under25)&&mk.under25>=58){facts.push(`Pinta cerrado: el Under 2.5 sale con ${pct(mk.under25)} %.`);highlights.push('Under 2.5');}
- else if(Number.isFinite(mk.btts_yes)&&mk.btts_yes>=58){facts.push(`Y que anoten ambos sale con ${pct(mk.btts_yes)} %.`);highlights.push('ambos');}
- return {facts:facts.slice(0,3),highlights,favorite:fav,top:{key:topKey,p:pct(topP)},xgTotal:total};
+ const k=marketPicks(m);
+ facts.push(k.result.clear?`El pronóstico de PICKRIX: gana ${k.result.team}, con ${k.result.p} %.`:`Duelo parejo, pero el pronóstico de PICKRIX se inclina por ${k.result.team}, con ${k.result.p} %.`);
+ facts.push(`Doble oportunidad: ${k.dc.label}, con ${k.dc.p} %.`);
+ if(k.goals)facts.push(k.goals.combo?`Y el combinado: ${k.goals.label}, con ${k.goals.p} %.`:`Y en goles: ${k.goals.label}, con ${k.goals.p} %.`);
+ highlights.push(`${k.result.p} %`,`${k.dc.p} %`);if(k.goals)highlights.push(`${k.goals.p} %`);
+ const xg=m.expectedGoals,total=xg&&Number.isFinite(xg.home)&&Number.isFinite(xg.away)?Math.round((xg.home+xg.away)*10)/10:null;
+ return {facts,highlights,favorite:k.result.team,top:{key:k.result.side,p:k.result.p},picks:k,xgTotal:total};
 }
 
 export function buildDaily({date,matches}){
@@ -76,6 +86,6 @@ export function buildDaily({date,matches}){
 const FORBIDDEN=/\b(segur[oa]|asegurad[oa]|garantizad[oa]|infalible|apuesta|dinero f[aá]cil)\b/i;
 export function validateDaily(d){
  const problems=[];
- for(const s of d.segments){if(FORBIDDEN.test(s.text))problems.push('forbidden:'+s.id);if(s.text.split(/\s+/).length>40)problems.push('long:'+s.id);}
+ for(const s of d.segments){if(FORBIDDEN.test(s.text))problems.push('forbidden:'+s.id);if(s.text.split(/\s+/).length>55)problems.push('long:'+s.id);}
  return {ok:!problems.length,problems};
 }
