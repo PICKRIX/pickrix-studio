@@ -7,29 +7,50 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Serie A: Sassuolo contra Napoli. El pronóstico de PICKRIX: gana Napoli, con 47 %. Dato curioso: Sassuolo no ganó en sus últimos cinco; Napoli, solo uno. Y ojo: el Over 2.5 sale con 72 %.",
+   "text": "Arrancamos con un partidazo en la Serie A: Sassuolo contra Napoli. Sassuolo no ganó en sus últimos cinco; Napoli, solo uno. El pronóstico de PICKRIX: gana Napoli, con 47 %. Doble oportunidad: Napoli o empate, con 68 %. Y el combinado: ambos marcan y Over 2.5, con 63 %.",
    "highlights": [
     "Sassuolo",
     "Napoli",
     "47 %",
-    "Over 2.5"
+    "68 %",
+    "63 %"
    ],
    "analysis": {
     "facts": [
+     "Sassuolo no ganó en sus últimos cinco; Napoli, solo uno.",
      "El pronóstico de PICKRIX: gana Napoli, con 47 %.",
-     "Dato curioso: Sassuolo no ganó en sus últimos cinco; Napoli, solo uno.",
-     "Y ojo: el Over 2.5 sale con 72 %."
+     "Doble oportunidad: Napoli o empate, con 68 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 63 %."
     ],
     "highlights": [
      "Sassuolo",
      "Napoli",
      "47 %",
-     "Over 2.5"
+     "68 %",
+     "63 %"
     ],
     "favorite": "Napoli",
     "top": {
      "key": "away",
      "p": 47
+    },
+    "picks": {
+     "result": {
+      "team": "Napoli",
+      "side": "away",
+      "p": 47,
+      "clear": true
+     },
+     "dc": {
+      "label": "Napoli o empate",
+      "code": "X2",
+      "p": 68
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 63,
+      "combo": true
+     }
     },
     "xgTotal": 3.8
    }
@@ -37,26 +58,50 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Seguimos en la Premier: Brighton contra Newcastle. El pronóstico de PICKRIX: gana Brighton, con 69 %. La clave: Brighton ganó cuatro de sus últimos cinco; Newcastle, uno.",
+   "text": "Seguimos en la Premier: Brighton contra Newcastle. Brighton ganó cuatro de sus últimos cinco; Newcastle, uno. El pronóstico de PICKRIX: gana Brighton, con 69 %. Doble oportunidad: Brighton o empate, con 88 %. Y en goles: Over 2.5, con 56 %.",
    "highlights": [
     "Brighton",
     "Newcastle",
-    "69 %"
+    "69 %",
+    "88 %",
+    "56 %"
    ],
    "analysis": {
     "facts": [
+     "Brighton ganó cuatro de sus últimos cinco; Newcastle, uno.",
      "El pronóstico de PICKRIX: gana Brighton, con 69 %.",
-     "La clave: Brighton ganó cuatro de sus últimos cinco; Newcastle, uno."
+     "Doble oportunidad: Brighton o empate, con 88 %.",
+     "Y en goles: Over 2.5, con 56 %."
     ],
     "highlights": [
      "Brighton",
      "Newcastle",
-     "69 %"
+     "69 %",
+     "88 %",
+     "56 %"
     ],
     "favorite": "Brighton",
     "top": {
      "key": "home",
      "p": 69
+    },
+    "picks": {
+     "result": {
+      "team": "Brighton",
+      "side": "home",
+      "p": 69,
+      "clear": true
+     },
+     "dc": {
+      "label": "Brighton o empate",
+      "code": "1X",
+      "p": 88
+     },
+     "goals": {
+      "label": "Over 2.5",
+      "p": 56,
+      "combo": false
+     }
     },
     "xgTotal": 2.9
    }
@@ -64,29 +109,50 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Ojo con este duelo en LaLiga: Deportivo de La Coruña contra Barcelona. El pronóstico de PICKRIX: gana Barcelona, con 53 %. La clave: Barcelona ganó sus últimos cinco; Deportivo de La Coruña, dos. Y ojo: el Over 2.5 sale con 70 %.",
+   "text": "Ojo con este duelo en LaLiga: Deportivo de La Coruña contra Barcelona. Barcelona ganó sus últimos cinco; Deportivo de La Coruña, dos. El pronóstico de PICKRIX: gana Barcelona, con 53 %. Doble oportunidad: Barcelona o empate, con 73 %. Y el combinado: ambos marcan y Over 2.5, con 59 %.",
    "highlights": [
     "Deportivo de La Coruña",
     "Barcelona",
     "53 %",
-    "Over 2.5"
+    "73 %",
+    "59 %"
    ],
    "analysis": {
     "facts": [
+     "Barcelona ganó sus últimos cinco; Deportivo de La Coruña, dos.",
      "El pronóstico de PICKRIX: gana Barcelona, con 53 %.",
-     "La clave: Barcelona ganó sus últimos cinco; Deportivo de La Coruña, dos.",
-     "Y ojo: el Over 2.5 sale con 70 %."
+     "Doble oportunidad: Barcelona o empate, con 73 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 59 %."
     ],
     "highlights": [
      "Deportivo de La Coruña",
      "Barcelona",
      "53 %",
-     "Over 2.5"
+     "73 %",
+     "59 %"
     ],
     "favorite": "Barcelona",
     "top": {
      "key": "away",
      "p": 53
+    },
+    "picks": {
+     "result": {
+      "team": "Barcelona",
+      "side": "away",
+      "p": 53,
+      "clear": true
+     },
+     "dc": {
+      "label": "Barcelona o empate",
+      "code": "X2",
+      "p": 73
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 59,
+      "combo": true
+     }
     },
     "xgTotal": 3.6
    }
@@ -94,28 +160,50 @@
   {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Aquí los números se ponen interesantes en la Bundesliga: Dortmund contra Leverkusen. Duelo parejo: 37 % para Dortmund, 25 % de empate y 38 % para Leverkusen. Aun así, el pronóstico de PICKRIX se inclina por Leverkusen. Dato clave: entre los dos suman 18 goles en sus últimos cinco.",
+   "text": "Aquí los números se ponen interesantes en la Bundesliga: Dortmund contra Leverkusen. Entre los dos suman 18 goles en sus últimos cinco. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Leverkusen, con 38 %. Doble oportunidad: Leverkusen o empate, con 63 %. Y en goles: ambos marcan, con 58 %.",
    "highlights": [
     "Dortmund",
     "Leverkusen",
-    "37 %",
-    "38 %"
+    "38 %",
+    "63 %",
+    "58 %"
    ],
    "analysis": {
     "facts": [
-     "Duelo parejo: 37 % para Dortmund, 25 % de empate y 38 % para Leverkusen. Aun así, el pronóstico de PICKRIX se inclina por Leverkusen.",
-     "Dato clave: entre los dos suman 18 goles en sus últimos cinco."
+     "Entre los dos suman 18 goles en sus últimos cinco.",
+     "Duelo parejo, pero el pronóstico de PICKRIX se inclina por Leverkusen, con 38 %.",
+     "Doble oportunidad: Leverkusen o empate, con 63 %.",
+     "Y en goles: ambos marcan, con 58 %."
     ],
     "highlights": [
      "Dortmund",
      "Leverkusen",
-     "37 %",
-     "38 %"
+     "38 %",
+     "63 %",
+     "58 %"
     ],
     "favorite": "Leverkusen",
     "top": {
      "key": "away",
      "p": 38
+    },
+    "picks": {
+     "result": {
+      "team": "Leverkusen",
+      "side": "away",
+      "p": 38,
+      "clear": false
+     },
+     "dc": {
+      "label": "Leverkusen o empate",
+      "code": "X2",
+      "p": 63
+     },
+     "goals": {
+      "label": "ambos marcan",
+      "p": 58,
+      "combo": false
+     }
     },
     "xgTotal": 2.9
    }
@@ -123,29 +211,50 @@
   {
    "id": "match-5",
    "matchIndex": 4,
-   "text": "Y cerramos con todo en la Serie A: Como contra Juventus. El pronóstico de PICKRIX: gana Como, con 51 %. Dato clave: entre los dos suman 27 goles en sus últimos cinco. Y ojo: el Over 2.5 sale con 59 %.",
+   "text": "Y cerramos con todo en la Serie A: Como contra Juventus. Entre los dos suman 27 goles en sus últimos cinco. El pronóstico de PICKRIX: gana Como, con 51 %. Doble oportunidad: Como o empate, con 74 %. Y en goles: ambos marcan, con 59 %.",
    "highlights": [
     "Como",
     "Juventus",
     "51 %",
-    "Over 2.5"
+    "74 %",
+    "59 %"
    ],
    "analysis": {
     "facts": [
+     "Entre los dos suman 27 goles en sus últimos cinco.",
      "El pronóstico de PICKRIX: gana Como, con 51 %.",
-     "Dato clave: entre los dos suman 27 goles en sus últimos cinco.",
-     "Y ojo: el Over 2.5 sale con 59 %."
+     "Doble oportunidad: Como o empate, con 74 %.",
+     "Y en goles: ambos marcan, con 59 %."
     ],
     "highlights": [
      "Como",
      "Juventus",
      "51 %",
-     "Over 2.5"
+     "74 %",
+     "59 %"
     ],
     "favorite": "Como",
     "top": {
      "key": "home",
      "p": 51
+    },
+    "picks": {
+     "result": {
+      "team": "Como",
+      "side": "home",
+      "p": 51,
+      "clear": true
+     },
+     "dc": {
+      "label": "Como o empate",
+      "code": "1X",
+      "p": 74
+     },
+     "goals": {
+      "label": "ambos marcan",
+      "p": 59,
+      "combo": false
+     }
     },
     "xgTotal": 3
    }
@@ -799,12 +908,7 @@
   }
  ],
  "check": {
-  "ok": false,
-  "problems": [
-   "long:match-1",
-   "long:match-3",
-   "long:match-4",
-   "long:match-5"
-  ]
+  "ok": true,
+  "problems": []
  }
 }
