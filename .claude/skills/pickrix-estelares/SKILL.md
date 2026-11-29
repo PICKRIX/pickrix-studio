@@ -46,6 +46,6 @@ la genera la usuaria en HeyGen y envía el audio. Repo: `PICKRIX/pickrix-studio`
 5. Revisa fotogramas (saludo, partidos, 2 análisis, despedida) antes de entregar.
 6. Escribe `DESCRIPCION_REDES.txt` (Instagram, TikTok, YouTube Shorts; gancho, partidos, pickrixapp.com,
    hashtags base #PICKRIX #Pickxers #PartidosEstelares #AnalisisDeportivo #EstadisticasDeportivas
-   #InteligenciaDeportiva #NoAdivinesAnaliza) y `CONTROL_DE_CALIDAD.txt` con lo verificado y lo pendiente.
+   #InteligenciaDeportiva #NoAdivinesAnaliza #tipster) y `CONTROL_DE_CALIDAD.txt` con lo verificado y lo pendiente.
 7. Envía VIDEO_FINAL.mp4, PORTADA.png y SUBTITULOS.srt con SendUserFile. Informa lo que falte (logos oficiales,
    música, fuentes externas). No generes FUENTES_VERIFICADAS ni REGISTRO_DE_PRECISION sin datos reales.
