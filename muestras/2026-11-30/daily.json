@@ -7,52 +7,52 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Superliga de Turquía: Göztepe contra Trabzonspor. Llegan parejos: Göztepe ganó cuatro de sus últimos cinco y Trabzonspor, tres. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Göztepe, con 40 %. Doble oportunidad: Göztepe o empate, con 64 %. Y el combinado: ambos marcan y Over 2.5, con 51 %.",
+   "text": "Arrancamos con un partidazo en la Serie A: Lecce contra Atalanta. Atalanta ganó dos de sus últimos cinco; Lecce, ninguno. El pronóstico de PICKRIX: gana Atalanta, con 45 %. Doble oportunidad: Atalanta o empate, con 67 %. Y el combinado: ambos marcan y Over 2.5, con 57 %.",
    "highlights": [
-    "Göztepe",
-    "Trabzonspor",
-    "40 %",
-    "64 %",
-    "51 %"
+    "Lecce",
+    "Atalanta",
+    "45 %",
+    "67 %",
+    "57 %"
    ],
    "analysis": {
     "facts": [
-     "Llegan parejos: Göztepe ganó cuatro de sus últimos cinco y Trabzonspor, tres.",
-     "Duelo parejo, pero el pronóstico de PICKRIX se inclina por Göztepe, con 40 %.",
-     "Doble oportunidad: Göztepe o empate, con 64 %.",
-     "Y el combinado: ambos marcan y Over 2.5, con 51 %."
+     "Atalanta ganó dos de sus últimos cinco; Lecce, ninguno.",
+     "El pronóstico de PICKRIX: gana Atalanta, con 45 %.",
+     "Doble oportunidad: Atalanta o empate, con 67 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 57 %."
     ],
     "highlights": [
-     "Göztepe",
-     "Trabzonspor",
-     "40 %",
-     "64 %",
-     "51 %"
+     "Lecce",
+     "Atalanta",
+     "45 %",
+     "67 %",
+     "57 %"
     ],
-    "favorite": "Göztepe",
+    "favorite": "Atalanta",
     "top": {
-     "key": "home",
-     "p": 40
+     "key": "away",
+     "p": 45
     },
     "picks": {
      "result": {
-      "team": "Göztepe",
-      "side": "home",
-      "p": 40,
-      "clear": false
+      "team": "Atalanta",
+      "side": "away",
+      "p": 45,
+      "clear": true
      },
      "dc": {
-      "label": "Göztepe o empate",
-      "code": "1X",
-      "p": 64
+      "label": "Atalanta o empate",
+      "code": "X2",
+      "p": 67
      },
      "goals": {
       "label": "ambos marcan y Over 2.5",
-      "p": 51,
+      "p": 57,
       "combo": true
      }
     },
-    "xgTotal": 3.1
+    "xgTotal": 3.4
    }
   },
   {
@@ -109,158 +109,195 @@
   {
    "id": "match-3",
    "matchIndex": 2,
-   "text": "Y cerramos con todo en Noruega: Lillestrom contra Ham-Kam. Llegan parejos: Lillestrom ganó tres de sus últimos cinco y Ham-Kam, dos. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Lillestrom, con 40 %. Doble oportunidad: Lillestrom o empate, con 63 %. Y el combinado: ambos marcan y Over 2.5, con 52 %.",
+   "text": "Ojo con este duelo en la Serie A: Cagliari contra Milan. Milan ganó cuatro de sus últimos cinco; Cagliari, uno. El pronóstico de PICKRIX: gana Milan, con 51 %. Doble oportunidad: Milan o empate, con 74 %. Y en goles: ambos marcan, con 60 %.",
    "highlights": [
-    "Lillestrom",
-    "Ham-Kam",
-    "40 %",
-    "63 %",
-    "52 %"
+    "Cagliari",
+    "Milan",
+    "51 %",
+    "74 %",
+    "60 %"
    ],
    "analysis": {
     "facts": [
-     "Llegan parejos: Lillestrom ganó tres de sus últimos cinco y Ham-Kam, dos.",
-     "Duelo parejo, pero el pronóstico de PICKRIX se inclina por Lillestrom, con 40 %.",
-     "Doble oportunidad: Lillestrom o empate, con 63 %.",
-     "Y el combinado: ambos marcan y Over 2.5, con 52 %."
+     "Milan ganó cuatro de sus últimos cinco; Cagliari, uno.",
+     "El pronóstico de PICKRIX: gana Milan, con 51 %.",
+     "Doble oportunidad: Milan o empate, con 74 %.",
+     "Y en goles: ambos marcan, con 60 %."
     ],
     "highlights": [
-     "Lillestrom",
-     "Ham-Kam",
-     "40 %",
-     "63 %",
-     "52 %"
+     "Cagliari",
+     "Milan",
+     "51 %",
+     "74 %",
+     "60 %"
     ],
-    "favorite": "Lillestrom",
+    "favorite": "Milan",
     "top": {
-     "key": "home",
-     "p": 40
+     "key": "away",
+     "p": 51
     },
     "picks": {
      "result": {
-      "team": "Lillestrom",
-      "side": "home",
-      "p": 40,
-      "clear": false
+      "team": "Milan",
+      "side": "away",
+      "p": 51,
+      "clear": true
      },
      "dc": {
-      "label": "Lillestrom o empate",
-      "code": "1X",
-      "p": 63
+      "label": "Milan o empate",
+      "code": "X2",
+      "p": 74
      },
      "goals": {
-      "label": "ambos marcan y Over 2.5",
-      "p": 52,
-      "combo": true
+      "label": "ambos marcan",
+      "p": 60,
+      "combo": false
      }
     },
     "xgTotal": 3.1
+   }
+  },
+  {
+   "id": "match-4",
+   "matchIndex": 3,
+   "text": "Aquí los números se ponen interesantes en LaLiga: Espanyol contra Getafe. Llegan parejos: Espanyol ganó dos de sus últimos cinco y Getafe, uno. El pronóstico de PICKRIX: gana Espanyol, con 50 %. Doble oportunidad: Espanyol o empate, con 76 %. Y en goles: Under 2.5, con 57 %.",
+   "highlights": [
+    "Espanyol",
+    "Getafe",
+    "50 %",
+    "76 %",
+    "57 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Llegan parejos: Espanyol ganó dos de sus últimos cinco y Getafe, uno.",
+     "El pronóstico de PICKRIX: gana Espanyol, con 50 %.",
+     "Doble oportunidad: Espanyol o empate, con 76 %.",
+     "Y en goles: Under 2.5, con 57 %."
+    ],
+    "highlights": [
+     "Espanyol",
+     "Getafe",
+     "50 %",
+     "76 %",
+     "57 %"
+    ],
+    "favorite": "Espanyol",
+    "top": {
+     "key": "home",
+     "p": 50
+    },
+    "picks": {
+     "result": {
+      "team": "Espanyol",
+      "side": "home",
+      "p": 50,
+      "clear": true
+     },
+     "dc": {
+      "label": "Espanyol o empate",
+      "code": "1X",
+      "p": 76
+     },
+     "goals": {
+      "label": "Under 2.5",
+      "p": 57,
+      "combo": false
+     }
+    },
+    "xgTotal": 2.4
+   }
+  },
+  {
+   "id": "match-5",
+   "matchIndex": 4,
+   "text": "Y cerramos con todo en la Liga de Portugal: Benfica contra Famalicao. Benfica ganó cuatro de sus últimos cinco; Famalicao, dos. El pronóstico de PICKRIX: gana Benfica, con 54 %. Doble oportunidad: Benfica o empate, con 76 %. Y el combinado: ambos marcan y Over 2.5, con 53 %.",
+   "highlights": [
+    "Benfica",
+    "Famalicao",
+    "54 %",
+    "76 %",
+    "53 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Benfica ganó cuatro de sus últimos cinco; Famalicao, dos.",
+     "El pronóstico de PICKRIX: gana Benfica, con 54 %.",
+     "Doble oportunidad: Benfica o empate, con 76 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 53 %."
+    ],
+    "highlights": [
+     "Benfica",
+     "Famalicao",
+     "54 %",
+     "76 %",
+     "53 %"
+    ],
+    "favorite": "Benfica",
+    "top": {
+     "key": "home",
+     "p": 54
+    },
+    "picks": {
+     "result": {
+      "team": "Benfica",
+      "side": "home",
+      "p": 54,
+      "clear": true
+     },
+     "dc": {
+      "label": "Benfica o empate",
+      "code": "1X",
+      "p": 76
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 53,
+      "combo": true
+     }
+    },
+    "xgTotal": 3.3
    }
   }
  ],
  "matches": [
   {
-   "id": "1584481",
-   "date": "2026-11-30T10:00:00-06:00",
-   "league": "Süper Lig",
-   "code": "turkey-superlig",
-   "home": "Göztepe",
-   "away": "Trabzonspor",
-   "homeLogo": "https://media.api-sports.io/football/teams/994.png",
-   "awayLogo": "https://media.api-sports.io/football/teams/998.png",
-   "importance": 30,
+   "id": "1550212",
+   "date": "2026-11-30T11:30:00-06:00",
+   "league": "Serie A",
+   "code": "135",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "homeLogo": "https://media.api-sports.io/football/teams/867.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/499.png",
+   "importance": 76,
    "oneXtwo": {
-    "home": 40.33,
-    "draw": 23.77,
-    "away": 35.9
+    "home": 33.14,
+    "draw": 22.32,
+    "away": 44.54
    },
    "markets": {
-    "over15": 81.7,
-    "under15": 18.3,
-    "over25": 60.14,
-    "under25": 39.86,
-    "over35": 37.79,
-    "under35": 62.21,
-    "btts_yes": 62.2,
-    "btts_no": 37.8,
-    "bo_yes_over": 51.44,
-    "bo_no_under": 29.09,
-    "bo_no_over": 8.71,
-    "bo_yes_under": 10.77
+    "over15": 85.67,
+    "under15": 14.33,
+    "over25": 66.63,
+    "under25": 33.37,
+    "over35": 44.85,
+    "under35": 55.15,
+    "btts_yes": 66.93,
+    "btts_no": 33.07,
+    "bo_yes_over": 57.47,
+    "bo_no_under": 23.91,
+    "bo_no_over": 9.16,
+    "bo_yes_under": 9.46
    },
    "expectedGoals": {
-    "home": 1.61,
-    "away": 1.5
+    "home": 1.58,
+    "away": 1.85
    },
    "homeRecent": [
     {
-     "date": "2026-11-22T10:30:00+00:00",
-     "opponent": "Erzurumspor FK",
-     "atHome": false,
-     "goalsFor": 1,
-     "goalsAgainst": 0,
-     "outcome": "G",
-     "score": "0–1"
-    },
-    {
-     "date": "2026-11-07T16:00:00+00:00",
-     "opponent": "Başakşehir",
-     "atHome": true,
-     "goalsFor": 1,
-     "goalsAgainst": 2,
-     "outcome": "P",
-     "score": "1–2"
-    },
-    {
-     "date": "2026-10-31T16:00:00+00:00",
-     "opponent": "Fenerbahçe",
-     "atHome": false,
-     "goalsFor": 2,
-     "goalsAgainst": 1,
-     "outcome": "G",
-     "score": "1–2"
-    },
-    {
-     "date": "2026-10-25T16:00:00+00:00",
-     "opponent": "Çorum FK",
-     "atHome": true,
-     "goalsFor": 2,
-     "goalsAgainst": 0,
-     "outcome": "G",
-     "score": "2–0"
-    },
-    {
-     "date": "2026-10-18T13:00:00+00:00",
-     "opponent": "Kocaelispor",
-     "atHome": false,
-     "goalsFor": 2,
-     "goalsAgainst": 1,
-     "outcome": "G",
-     "score": "1–2"
-    }
-   ],
-   "awayRecent": [
-    {
-     "date": "2026-11-26T20:00:00+00:00",
-     "opponent": "CSKA Sofia",
-     "atHome": false,
-     "goalsFor": 2,
-     "goalsAgainst": 1,
-     "outcome": "G",
-     "score": "1–2"
-    },
-    {
-     "date": "2026-11-22T16:00:00+00:00",
-     "opponent": "Eyüpspor",
-     "atHome": true,
-     "goalsFor": 1,
-     "goalsAgainst": 0,
-     "outcome": "G",
-     "score": "1–0"
-    },
-    {
-     "date": "2026-11-15T14:00:00+00:00",
-     "opponent": "Zenit",
+     "date": "2026-11-21T14:00:00+00:00",
+     "opponent": "Lazio",
      "atHome": false,
      "goalsFor": 0,
      "goalsAgainst": 3,
@@ -268,22 +305,87 @@
      "score": "3–0"
     },
     {
-     "date": "2026-11-08T15:30:00+00:00",
-     "opponent": "Alanyaspor",
+     "date": "2026-11-07T14:00:00+00:00",
+     "opponent": "Torino",
      "atHome": false,
-     "goalsFor": 2,
+     "goalsFor": 1,
+     "goalsAgainst": 1,
+     "outcome": "E",
+     "score": "1–1"
+    },
+    {
+     "date": "2026-11-01T17:00:00+00:00",
+     "opponent": "Genoa",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-10-29T17:30:00+00:00",
+     "opponent": "Frosinone",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 5,
+     "outcome": "P",
+     "score": "5–1"
+    },
+    {
+     "date": "2026-10-25T17:00:00+00:00",
+     "opponent": "Juventus",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "0–2"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-26T20:00:00+00:00",
+     "opponent": "Borac Banja Luka",
+     "atHome": false,
+     "goalsFor": 3,
+     "goalsAgainst": 2,
+     "outcome": "G",
+     "score": "2–3"
+    },
+    {
+     "date": "2026-11-22T19:45:00+00:00",
+     "opponent": "Inter",
+     "atHome": true,
+     "goalsFor": 4,
+     "goalsAgainst": 4,
+     "outcome": "E",
+     "score": "4–4"
+    },
+    {
+     "date": "2026-11-08T14:00:00+00:00",
+     "opponent": "Monza",
+     "atHome": false,
+     "goalsFor": 1,
      "goalsAgainst": 0,
      "outcome": "G",
-     "score": "0–2"
+     "score": "0–1"
     },
     {
      "date": "2026-11-05T17:45:00+00:00",
-     "opponent": "SC Freiburg",
+     "opponent": "Kairat Almaty",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 1,
+     "outcome": "E",
+     "score": "1–1"
+    },
+    {
+     "date": "2026-11-02T19:45:00+00:00",
+     "opponent": "Parma",
      "atHome": true,
      "goalsFor": 0,
-     "goalsAgainst": 1,
+     "goalsAgainst": 3,
      "outcome": "P",
-     "score": "0–1"
+     "score": "0–3"
     }
    ],
    "quality": "exploratory"
@@ -418,116 +520,107 @@
    "quality": "exploratory"
   },
   {
-   "id": "1494815",
-   "date": "2026-11-30T12:00:00-06:00",
-   "league": "Eliteserien · Noruega",
-   "code": "norway-eliteserien",
-   "home": "Lillestrom",
-   "away": "Ham-Kam",
-   "homeLogo": "https://media.api-sports.io/football/teams/321.png",
-   "awayLogo": "https://media.api-sports.io/football/teams/2159.png",
-   "importance": 30,
+   "id": "1550208",
+   "date": "2026-11-30T13:45:00-06:00",
+   "league": "Serie A",
+   "code": "135",
+   "home": "Cagliari",
+   "away": "AC Milan",
+   "homeLogo": "https://media.api-sports.io/football/teams/490.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/489.png",
+   "importance": 90,
    "oneXtwo": {
-    "home": 39.68,
-    "draw": 23.68,
-    "away": 36.64
+    "home": 26.49,
+    "draw": 23.01,
+    "away": 50.5
    },
    "markets": {
-    "over15": 82.03,
-    "under15": 17.97,
-    "over25": 60.67,
-    "under25": 39.33,
-    "over35": 38.33,
-    "under35": 61.67,
-    "btts_yes": 62.64,
-    "btts_no": 37.36,
-    "bo_yes_over": 51.96,
-    "bo_no_under": 28.65,
-    "bo_no_over": 8.71,
-    "bo_yes_under": 10.68
+    "over15": 81.1,
+    "under15": 18.9,
+    "over25": 59.22,
+    "under25": 40.78,
+    "over35": 36.83,
+    "under35": 63.17,
+    "btts_yes": 59.86,
+    "btts_no": 40.14,
+    "bo_yes_over": 49.28,
+    "bo_no_under": 30.2,
+    "bo_no_over": 9.94,
+    "bo_yes_under": 10.58
    },
    "expectedGoals": {
-    "home": 1.6,
-    "away": 1.53
+    "home": 1.26,
+    "away": 1.81
    },
    "homeRecent": [
     {
-     "date": "2026-11-26T20:00:00+00:00",
-     "opponent": "Lyon",
+     "date": "2026-11-21T14:00:00+00:00",
+     "opponent": "Como",
      "atHome": false,
      "goalsFor": 0,
-     "goalsAgainst": 0,
-     "outcome": "E",
-     "score": "0–0"
-    },
-    {
-     "date": "2026-11-22T18:15:00+00:00",
-     "opponent": "Sarpsborg 08 FF",
-     "atHome": false,
-     "goalsFor": 2,
-     "goalsAgainst": 0,
-     "outcome": "G",
-     "score": "0–2"
-    },
-    {
-     "date": "2026-11-08T16:00:00+00:00",
-     "opponent": "Aalesund",
-     "atHome": true,
-     "goalsFor": 3,
      "goalsAgainst": 2,
-     "outcome": "G",
-     "score": "3–2"
-    },
-    {
-     "date": "2026-11-05T17:45:00+00:00",
-     "opponent": "Plzen",
-     "atHome": true,
-     "goalsFor": 0,
-     "goalsAgainst": 1,
      "outcome": "P",
-     "score": "0–1"
+     "score": "2–0"
     },
     {
-     "date": "2026-11-01T16:00:00+00:00",
-     "opponent": "Start",
-     "atHome": false,
+     "date": "2026-11-07T14:00:00+00:00",
+     "opponent": "Frosinone",
+     "atHome": true,
      "goalsFor": 1,
      "goalsAgainst": 0,
      "outcome": "G",
-     "score": "0–1"
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-01T14:00:00+00:00",
+     "opponent": "Lazio",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-10-27T19:45:00+00:00",
+     "opponent": "AS Roma",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 4,
+     "outcome": "P",
+     "score": "4–2"
+    },
+    {
+     "date": "2026-10-24T13:00:00+00:00",
+     "opponent": "Bologna",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "0–2"
     }
    ],
    "awayRecent": [
     {
-     "date": "2026-11-21T15:00:00+00:00",
-     "opponent": "Fredrikstad",
-     "atHome": true,
-     "goalsFor": 0,
-     "goalsAgainst": 0,
-     "outcome": "E",
-     "score": "0–0"
-    },
-    {
-     "date": "2026-11-08T16:00:00+00:00",
-     "opponent": "Sarpsborg 08 FF",
-     "atHome": true,
-     "goalsFor": 3,
-     "goalsAgainst": 0,
-     "outcome": "G",
-     "score": "3–0"
-    },
-    {
-     "date": "2026-11-01T16:00:00+00:00",
-     "opponent": "KFUM Oslo",
+     "date": "2026-11-26T17:45:00+00:00",
+     "opponent": "Olympiakos Piraeus",
      "atHome": false,
-     "goalsFor": 2,
+     "goalsFor": 4,
      "goalsAgainst": 2,
-     "outcome": "E",
-     "score": "2–2"
+     "outcome": "G",
+     "score": "2–4"
     },
     {
-     "date": "2026-10-28T17:00:00+00:00",
-     "opponent": "Rosenborg",
+     "date": "2026-11-22T17:00:00+00:00",
+     "opponent": "Frosinone",
+     "atHome": true,
+     "goalsFor": 5,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "5–1"
+    },
+    {
+     "date": "2026-11-08T14:00:00+00:00",
+     "opponent": "Genoa",
      "atHome": false,
      "goalsFor": 2,
      "goalsAgainst": 1,
@@ -535,22 +628,288 @@
      "score": "1–2"
     },
     {
-     "date": "2026-10-24T16:00:00+00:00",
-     "opponent": "Rosenborg",
+     "date": "2026-11-05T17:45:00+00:00",
+     "opponent": "Ferencvarosi TC",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "0–2"
+    },
+    {
+     "date": "2026-10-31T19:45:00+00:00",
+     "opponent": "Inter",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "3–1"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
+   "id": "1570467",
+   "date": "2026-11-30T14:00:00-06:00",
+   "league": "LaLiga",
+   "code": "140",
+   "home": "Espanyol",
+   "away": "Getafe",
+   "homeLogo": "https://media.api-sports.io/football/teams/540.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/546.png",
+   "importance": 86,
+   "oneXtwo": {
+    "home": 49.73,
+    "draw": 26.4,
+    "away": 23.87
+   },
+   "markets": {
+    "over15": 69.21,
+    "under15": 30.79,
+    "over25": 43.09,
+    "under25": 56.91,
+    "over35": 22.18,
+    "under35": 77.82,
+    "btts_yes": 46.67,
+    "btts_no": 53.33,
+    "bo_yes_over": 34.28,
+    "bo_no_under": 44.51,
+    "bo_no_over": 8.81,
+    "bo_yes_under": 12.4
+   },
+   "expectedGoals": {
+    "home": 1.47,
+    "away": 0.93
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-20T20:00:00+00:00",
+     "opponent": "Athletic Club",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–1"
+    },
+    {
+     "date": "2026-11-07T15:15:00+00:00",
+     "opponent": "Deportivo La Coruna",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-10-30T20:00:00+00:00",
+     "opponent": "Villarreal",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–1"
+    },
+    {
+     "date": "2026-10-27T18:00:00+00:00",
+     "opponent": "Sestao River",
+     "atHome": false,
+     "goalsFor": 3,
+     "goalsAgainst": 4,
+     "outcome": "P",
+     "score": "4–3"
+    },
+    {
+     "date": "2026-10-24T14:15:00+00:00",
+     "opponent": "Racing Santander",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "2–1"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-26T17:45:00+00:00",
+     "opponent": "FC Iberia 1999",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-22T20:00:00+00:00",
+     "opponent": "Atletico Madrid",
      "atHome": true,
      "goalsFor": 0,
      "goalsAgainst": 3,
      "outcome": "P",
      "score": "0–3"
+    },
+    {
+     "date": "2026-11-08T17:30:00+00:00",
+     "opponent": "Villarreal",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-11-05T20:00:00+00:00",
+     "opponent": "Brighton",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "0–1"
+    },
+    {
+     "date": "2026-11-01T13:00:00+00:00",
+     "opponent": "Sevilla",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "3–1"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
+   "id": "1575547",
+   "date": "2026-11-30T14:15:00-06:00",
+   "league": "Primeira Liga",
+   "code": "94",
+   "home": "Benfica",
+   "away": "Famalicao",
+   "homeLogo": "https://media.api-sports.io/football/teams/211.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/242.png",
+   "importance": 64,
+   "oneXtwo": {
+    "home": 54.48,
+    "draw": 21.43,
+    "away": 24.09
+   },
+   "markets": {
+    "over15": 84.37,
+    "under15": 15.63,
+    "over25": 64.44,
+    "under25": 35.56,
+    "over35": 42.38,
+    "under35": 57.62,
+    "btts_yes": 62.96,
+    "btts_no": 37.04,
+    "bo_yes_over": 53.48,
+    "bo_no_under": 26.09,
+    "bo_no_over": 10.95,
+    "bo_yes_under": 9.47
+   },
+   "expectedGoals": {
+    "home": 2.03,
+    "away": 1.29
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-26T17:45:00+00:00",
+     "opponent": "Plzen",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 4,
+     "outcome": "P",
+     "score": "4–0"
+    },
+    {
+     "date": "2026-11-22T20:45:00+00:00",
+     "opponent": "Torreense",
+     "atHome": false,
+     "goalsFor": 3,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–3"
+    },
+    {
+     "date": "2026-11-08T20:30:00+00:00",
+     "opponent": "Estrela",
+     "atHome": false,
+     "goalsFor": 3,
+     "goalsAgainst": 2,
+     "outcome": "G",
+     "score": "2–3"
+    },
+    {
+     "date": "2026-11-05T20:00:00+00:00",
+     "opponent": "Lech Poznan",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "3–1"
+    },
+    {
+     "date": "2026-11-02T20:15:00+00:00",
+     "opponent": "Alverca",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "1–0"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-06T20:45:00+00:00",
+     "opponent": "Arouca",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-01T20:30:00+00:00",
+     "opponent": "SC Braga",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "3–0"
+    },
+    {
+     "date": "2026-10-29T18:45:00+00:00",
+     "opponent": "SC Braga",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    },
+    {
+     "date": "2026-10-25T18:00:00+00:00",
+     "opponent": "Rio Ave",
+     "atHome": false,
+     "goalsFor": 4,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–4"
+    },
+    {
+     "date": "2026-10-18T18:30:00+00:00",
+     "opponent": "Paredes",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "1–0"
     }
    ],
    "quality": "exploratory"
   }
  ],
  "check": {
-  "ok": false,
-  "problems": [
-   "long:match-1"
-  ]
- }
+  "ok": true,
+  "problems": []
+ },
+ "nota": "Diario 30/11: 5 partidos europeos a petición (incluye 3 de la lista de Estelares)."
 }
