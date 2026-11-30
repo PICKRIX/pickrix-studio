@@ -15,9 +15,6 @@ on:
       daily_desde:
         description: 'Solo DIARIO: partidos que empiecen después de HH:MM (CDMX), sin repetir ESTELARES'
         default: ''
-  push:
-    branches: [main]
-    paths: ['daily/**', '.github/workflows/pickrix-daily-datos.yml']
 
 permissions:
   contents: write
