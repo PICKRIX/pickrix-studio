@@ -58,7 +58,7 @@
   {
    "id": "match-2",
    "matchIndex": 1,
-   "text": "Y cerramos con todo en la Superliga de Turquía: Beşiktaş contra Galatasaray. Galatasaray ganó sus últimos cinco; Beşiktaş, tres. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Galatasaray, con 40 %. Doble oportunidad: Galatasaray o empate, con 62 %. Y el combinado: ambos marcan y Over 2.5, con 58 %.",
+   "text": "Seguimos en la Superliga de Turquía: Beşiktaş contra Galatasaray. Galatasaray ganó sus últimos cinco; Beşiktaş, tres. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Galatasaray, con 40 %. Doble oportunidad: Galatasaray o empate, con 62 %. Y el combinado: ambos marcan y Over 2.5, con 58 %.",
    "highlights": [
     "Beşiktaş",
     "Galatasaray",
@@ -104,6 +104,57 @@
      }
     },
     "xgTotal": 3.5
+   }
+  },
+  {
+   "id": "match-3",
+   "matchIndex": 2,
+   "text": "Y cerramos con todo en Noruega: Lillestrom contra Ham-Kam. Llegan parejos: Lillestrom ganó tres de sus últimos cinco y Ham-Kam, dos. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Lillestrom, con 40 %. Doble oportunidad: Lillestrom o empate, con 63 %. Y el combinado: ambos marcan y Over 2.5, con 52 %.",
+   "highlights": [
+    "Lillestrom",
+    "Ham-Kam",
+    "40 %",
+    "63 %",
+    "52 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Llegan parejos: Lillestrom ganó tres de sus últimos cinco y Ham-Kam, dos.",
+     "Duelo parejo, pero el pronóstico de PICKRIX se inclina por Lillestrom, con 40 %.",
+     "Doble oportunidad: Lillestrom o empate, con 63 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 52 %."
+    ],
+    "highlights": [
+     "Lillestrom",
+     "Ham-Kam",
+     "40 %",
+     "63 %",
+     "52 %"
+    ],
+    "favorite": "Lillestrom",
+    "top": {
+     "key": "home",
+     "p": 40
+    },
+    "picks": {
+     "result": {
+      "team": "Lillestrom",
+      "side": "home",
+      "p": 40,
+      "clear": false
+     },
+     "dc": {
+      "label": "Lillestrom o empate",
+      "code": "1X",
+      "p": 63
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 52,
+      "combo": true
+     }
+    },
+    "xgTotal": 3.1
    }
   }
  ],
@@ -362,6 +413,135 @@
      "goalsAgainst": 0,
      "outcome": "G",
      "score": "0–4"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
+   "id": "1494815",
+   "date": "2026-11-30T12:00:00-06:00",
+   "league": "Eliteserien · Noruega",
+   "code": "norway-eliteserien",
+   "home": "Lillestrom",
+   "away": "Ham-Kam",
+   "homeLogo": "https://media.api-sports.io/football/teams/321.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/2159.png",
+   "importance": 30,
+   "oneXtwo": {
+    "home": 39.68,
+    "draw": 23.68,
+    "away": 36.64
+   },
+   "markets": {
+    "over15": 82.03,
+    "under15": 17.97,
+    "over25": 60.67,
+    "under25": 39.33,
+    "over35": 38.33,
+    "under35": 61.67,
+    "btts_yes": 62.64,
+    "btts_no": 37.36,
+    "bo_yes_over": 51.96,
+    "bo_no_under": 28.65,
+    "bo_no_over": 8.71,
+    "bo_yes_under": 10.68
+   },
+   "expectedGoals": {
+    "home": 1.6,
+    "away": 1.53
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-26T20:00:00+00:00",
+     "opponent": "Lyon",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-11-22T18:15:00+00:00",
+     "opponent": "Sarpsborg 08 FF",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–2"
+    },
+    {
+     "date": "2026-11-08T16:00:00+00:00",
+     "opponent": "Aalesund",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 2,
+     "outcome": "G",
+     "score": "3–2"
+    },
+    {
+     "date": "2026-11-05T17:45:00+00:00",
+     "opponent": "Plzen",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "0–1"
+    },
+    {
+     "date": "2026-11-01T16:00:00+00:00",
+     "opponent": "Start",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–1"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-21T15:00:00+00:00",
+     "opponent": "Fredrikstad",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-11-08T16:00:00+00:00",
+     "opponent": "Sarpsborg 08 FF",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "3–0"
+    },
+    {
+     "date": "2026-11-01T16:00:00+00:00",
+     "opponent": "KFUM Oslo",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    },
+    {
+     "date": "2026-10-28T17:00:00+00:00",
+     "opponent": "Rosenborg",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-10-24T16:00:00+00:00",
+     "opponent": "Rosenborg",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "0–3"
     }
    ],
    "quality": "exploratory"
