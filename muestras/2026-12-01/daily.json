@@ -7,58 +7,7 @@
   {
    "id": "match-1",
    "matchIndex": 0,
-   "text": "Arrancamos con un partidazo en la Champions de Asia: Beijing Guoan contra Ratchaburi. Ratchaburi no ganó en sus últimos cinco; Beijing Guoan, solo uno. El pronóstico de PICKRIX: gana Beijing Guoan, con 43 %. Doble oportunidad: Beijing Guoan o empate, con 65 %. Y el combinado: ambos marcan y Over 2.5, con 61 %.",
-   "highlights": [
-    "Beijing Guoan",
-    "Ratchaburi",
-    "43 %",
-    "65 %",
-    "61 %"
-   ],
-   "analysis": {
-    "facts": [
-     "Ratchaburi no ganó en sus últimos cinco; Beijing Guoan, solo uno.",
-     "El pronóstico de PICKRIX: gana Beijing Guoan, con 43 %.",
-     "Doble oportunidad: Beijing Guoan o empate, con 65 %.",
-     "Y el combinado: ambos marcan y Over 2.5, con 61 %."
-    ],
-    "highlights": [
-     "Beijing Guoan",
-     "Ratchaburi",
-     "43 %",
-     "65 %",
-     "61 %"
-    ],
-    "favorite": "Beijing Guoan",
-    "top": {
-     "key": "home",
-     "p": 43
-    },
-    "picks": {
-     "result": {
-      "team": "Beijing Guoan",
-      "side": "home",
-      "p": 43,
-      "clear": true
-     },
-     "dc": {
-      "label": "Beijing Guoan o empate",
-      "code": "1X",
-      "p": 65
-     },
-     "goals": {
-      "label": "ambos marcan y Over 2.5",
-      "p": 61,
-      "combo": true
-     }
-    },
-    "xgTotal": 3.6
-   }
-  },
-  {
-   "id": "match-2",
-   "matchIndex": 1,
-   "text": "Seguimos en la Champions de Asia: Buriram United contra Kyoto Sanga. Kyoto Sanga ganó cuatro de sus últimos cinco; Buriram United, dos. El pronóstico de PICKRIX: gana Buriram United, con 44 %. Doble oportunidad: Buriram United o empate, con 68 %. Y en goles: ambos marcan, con 59 %.",
+   "text": "Arrancamos con un partidazo en la Champions de Asia: Buriram United contra Kyoto Sanga. Kyoto Sanga ganó cuatro de sus últimos cinco; Buriram United, dos. El pronóstico de PICKRIX: gana Buriram United, con 44 %. Doble oportunidad: Buriram United o empate, con 68 %. Y en goles: ambos marcan, con 59 %.",
    "highlights": [
     "Buriram United",
     "Kyoto Sanga",
@@ -107,9 +56,9 @@
    }
   },
   {
-   "id": "match-3",
-   "matchIndex": 2,
-   "text": "Ojo con este duelo en la Champions de Asia: Johor contra Daejeon Citizen. Entre los dos suman 22 goles en sus últimos cinco. El pronóstico de PICKRIX: gana Johor, con 72 %. Doble oportunidad: Johor o empate, con 88 %. Y el combinado: ambos marcan y Over 2.5, con 52 %.",
+   "id": "match-2",
+   "matchIndex": 1,
+   "text": "Seguimos en la Champions de Asia: Johor contra Daejeon Citizen. Entre los dos suman 22 goles en sus últimos cinco. El pronóstico de PICKRIX: gana Johor, con 72 %. Doble oportunidad: Johor o empate, con 88 %. Y el combinado: ambos marcan y Over 2.5, con 52 %.",
    "highlights": [
     "Johor",
     "Daejeon Citizen",
@@ -158,9 +107,60 @@
    }
   },
   {
+   "id": "match-3",
+   "matchIndex": 2,
+   "text": "Ojo con este duelo en la Premier: Coventry contra Ipswich. Coventry ganó dos de sus últimos cinco; Ipswich, ninguno. El pronóstico de PICKRIX: gana Coventry, con 45 %. Doble oportunidad: Coventry o empate, con 68 %. Y el combinado: ambos marcan y Over 2.5, con 58 %.",
+   "highlights": [
+    "Coventry",
+    "Ipswich",
+    "45 %",
+    "68 %",
+    "58 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Coventry ganó dos de sus últimos cinco; Ipswich, ninguno.",
+     "El pronóstico de PICKRIX: gana Coventry, con 45 %.",
+     "Doble oportunidad: Coventry o empate, con 68 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 58 %."
+    ],
+    "highlights": [
+     "Coventry",
+     "Ipswich",
+     "45 %",
+     "68 %",
+     "58 %"
+    ],
+    "favorite": "Coventry",
+    "top": {
+     "key": "home",
+     "p": 45
+    },
+    "picks": {
+     "result": {
+      "team": "Coventry",
+      "side": "home",
+      "p": 45,
+      "clear": true
+     },
+     "dc": {
+      "label": "Coventry o empate",
+      "code": "1X",
+      "p": 68
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 58,
+      "combo": true
+     }
+    },
+    "xgTotal": 3.5
+   }
+  },
+  {
    "id": "match-4",
    "matchIndex": 3,
-   "text": "Y cerramos con todo en la Liga de Colombia: Bucaramanga contra Deportivo Cali. Bucaramanga ganó dos de sus últimos cinco; Deportivo Cali, ninguno. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Bucaramanga, con 39 %. Doble oportunidad: Bucaramanga o empate, con 67 %. Y en goles: Under 2.5, con 60 %.",
+   "text": "Aquí los números se ponen interesantes en la Liga de Colombia: Bucaramanga contra Deportivo Cali. Bucaramanga ganó dos de sus últimos cinco; Deportivo Cali, ninguno. Duelo parejo, pero el pronóstico de PICKRIX se inclina por Bucaramanga, con 39 %. Doble oportunidad: Bucaramanga o empate, con 67 %. Y en goles: Under 2.5, con 60 %.",
    "highlights": [
     "Bucaramanga",
     "Deportivo Cali",
@@ -207,138 +207,60 @@
     },
     "xgTotal": 2.3
    }
+  },
+  {
+   "id": "match-5",
+   "matchIndex": 4,
+   "text": "Y cerramos con todo en la Liga de Colombia: America de Cali contra Millonarios. Llegan parejos: America de Cali ganó dos de sus últimos cinco y Millonarios, dos. El pronóstico de PICKRIX: gana America de Cali, con 42 %. Doble oportunidad: America de Cali o empate, con 71 %. Y el combinado: que no anoten ambos y Under 2.5, con 52 %.",
+   "highlights": [
+    "America de Cali",
+    "Millonarios",
+    "42 %",
+    "71 %",
+    "52 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Llegan parejos: America de Cali ganó dos de sus últimos cinco y Millonarios, dos.",
+     "El pronóstico de PICKRIX: gana America de Cali, con 42 %.",
+     "Doble oportunidad: America de Cali o empate, con 71 %.",
+     "Y el combinado: que no anoten ambos y Under 2.5, con 52 %."
+    ],
+    "highlights": [
+     "America de Cali",
+     "Millonarios",
+     "42 %",
+     "71 %",
+     "52 %"
+    ],
+    "favorite": "America de Cali",
+    "top": {
+     "key": "home",
+     "p": 42
+    },
+    "picks": {
+     "result": {
+      "team": "America de Cali",
+      "side": "home",
+      "p": 42,
+      "clear": true
+     },
+     "dc": {
+      "label": "America de Cali o empate",
+      "code": "1X",
+      "p": 71
+     },
+     "goals": {
+      "label": "que no anoten ambos y Under 2.5",
+      "p": 52,
+      "combo": true
+     }
+    },
+    "xgTotal": 2.1
+   }
   }
  ],
  "matches": [
-  {
-   "id": "1629994",
-   "date": "2026-12-01T06:15:00-06:00",
-   "league": "AFC Champions League",
-   "code": "17",
-   "home": "Beijing Guoan",
-   "away": "Ratchaburi",
-   "homeLogo": "https://media.api-sports.io/football/teams/830.png",
-   "awayLogo": "https://media.api-sports.io/football/teams/2776.png",
-   "importance": 30,
-   "oneXtwo": {
-    "home": 43.25,
-    "draw": 21.81,
-    "away": 34.94
-   },
-   "markets": {
-    "over15": 87.48,
-    "under15": 12.52,
-    "over25": 69.81,
-    "under25": 30.19,
-    "over35": 48.58,
-    "under35": 51.42,
-    "btts_yes": 69.56,
-    "btts_no": 30.44,
-    "bo_yes_over": 60.76,
-    "bo_no_under": 21.38,
-    "bo_no_over": 9.05,
-    "bo_yes_under": 8.81
-   },
-   "expectedGoals": {
-    "home": 1.91,
-    "away": 1.7
-   },
-   "homeRecent": [
-    {
-     "date": "2026-11-24T10:00:00+00:00",
-     "opponent": "Daejeon Citizen",
-     "atHome": false,
-     "goalsFor": 2,
-     "goalsAgainst": 3,
-     "outcome": "P",
-     "score": "3–2"
-    },
-    {
-     "date": "2026-11-20T11:35:00+00:00",
-     "opponent": "SHANGHAI SIPG",
-     "atHome": true,
-     "goalsFor": 0,
-     "goalsAgainst": 2,
-     "outcome": "P",
-     "score": "0–2"
-    },
-    {
-     "date": "2026-11-08T07:30:00+00:00",
-     "opponent": "Chongqing Tongliang Long",
-     "atHome": true,
-     "goalsFor": 1,
-     "goalsAgainst": 0,
-     "outcome": "G",
-     "score": "1–0"
-    },
-    {
-     "date": "2026-11-03T12:15:00+00:00",
-     "opponent": "Port FC",
-     "atHome": false,
-     "goalsFor": 4,
-     "goalsAgainst": 7,
-     "outcome": "P",
-     "score": "7–4"
-    },
-    {
-     "date": "2026-10-27T12:15:00+00:00",
-     "opponent": "Jeonbuk Motors",
-     "atHome": true,
-     "goalsFor": 2,
-     "goalsAgainst": 2,
-     "outcome": "E",
-     "score": "2–2"
-    }
-   ],
-   "awayRecent": [
-    {
-     "date": "2026-11-24T12:15:00+00:00",
-     "opponent": "Johor Darul Takzim FC",
-     "atHome": true,
-     "goalsFor": 1,
-     "goalsAgainst": 1,
-     "outcome": "E",
-     "score": "1–1"
-    },
-    {
-     "date": "2026-11-21T12:30:00+00:00",
-     "opponent": "Prachuap",
-     "atHome": true,
-     "goalsFor": 0,
-     "goalsAgainst": 1,
-     "outcome": "P",
-     "score": "0–1"
-    },
-    {
-     "date": "2026-11-18T11:30:00+00:00",
-     "opponent": "Tampines Rovers",
-     "atHome": false,
-     "goalsFor": 2,
-     "goalsAgainst": 3,
-     "outcome": "P",
-     "score": "3–2"
-    },
-    {
-     "date": "2026-11-08T12:00:00+00:00",
-     "opponent": "Buriram United",
-     "atHome": true,
-     "goalsFor": 1,
-     "goalsAgainst": 2,
-     "outcome": "P",
-     "score": "1–2"
-    },
-    {
-     "date": "2026-11-03T10:00:00+00:00",
-     "opponent": "Vissel Kobe",
-     "atHome": false,
-     "goalsFor": 2,
-     "goalsAgainst": 3,
-     "outcome": "P",
-     "score": "3–2"
-    }
-   ],
-   "quality": "exploratory"
-  },
   {
    "id": "1629995",
    "date": "2026-12-01T06:15:00-06:00",
@@ -598,6 +520,135 @@
    "quality": "exploratory"
   },
   {
+   "id": "1557491",
+   "date": "2026-12-01T14:00:00-06:00",
+   "league": "Premier League",
+   "code": "39",
+   "home": "Coventry",
+   "away": "Ipswich",
+   "homeLogo": "https://media.api-sports.io/football/teams/1346.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/57.png",
+   "importance": 88,
+   "oneXtwo": {
+    "home": 45.49,
+    "draw": 22.1,
+    "away": 32.41
+   },
+   "markets": {
+    "over15": 86.13,
+    "under15": 13.87,
+    "over25": 67.43,
+    "under25": 32.57,
+    "over35": 45.77,
+    "under35": 54.23,
+    "btts_yes": 67.44,
+    "btts_no": 32.56,
+    "bo_yes_over": 58.16,
+    "bo_no_under": 23.3,
+    "bo_no_over": 9.26,
+    "bo_yes_under": 9.27
+   },
+   "expectedGoals": {
+    "home": 1.9,
+    "away": 1.58
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-28T15:00:00+00:00",
+     "opponent": "Leeds",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "3–0"
+    },
+    {
+     "date": "2026-11-21T15:00:00+00:00",
+     "opponent": "Crystal Palace",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 2,
+     "outcome": "G",
+     "score": "3–2"
+    },
+    {
+     "date": "2026-11-06T20:00:00+00:00",
+     "opponent": "Everton",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "3–1"
+    },
+    {
+     "date": "2026-10-31T15:00:00+00:00",
+     "opponent": "Sunderland",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "3–1"
+    },
+    {
+     "date": "2026-10-24T14:00:00+00:00",
+     "opponent": "Fulham",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "0–1"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-28T17:30:00+00:00",
+     "opponent": "Aston Villa",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    },
+    {
+     "date": "2026-11-21T15:00:00+00:00",
+     "opponent": "Tottenham",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-11-08T14:00:00+00:00",
+     "opponent": "Bournemouth",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-10-31T15:00:00+00:00",
+     "opponent": "Hull City",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    },
+    {
+     "date": "2026-10-23T19:00:00+00:00",
+     "opponent": "Nottingham Forest",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 1,
+     "outcome": "E",
+     "score": "1–1"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
    "id": "1651155",
    "date": "2026-12-01T17:20:00-06:00",
    "league": "Primera A",
@@ -725,10 +776,142 @@
     }
    ],
    "quality": "exploratory"
+  },
+  {
+   "id": "1651156",
+   "date": "2026-12-01T19:30:00-06:00",
+   "league": "Primera A",
+   "code": "colombia-primera",
+   "home": "America de Cali",
+   "away": "Millonarios",
+   "homeLogo": "https://media.api-sports.io/football/teams/1138.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/1125.png",
+   "importance": 44,
+   "oneXtwo": {
+    "home": 41.55,
+    "draw": 29.73,
+    "away": 28.72
+   },
+   "markets": {
+    "over15": 61.76,
+    "under15": 38.24,
+    "over25": 34.75,
+    "under25": 65.25,
+    "over35": 15.93,
+    "under35": 84.07,
+    "btts_yes": 41.46,
+    "btts_no": 58.54,
+    "bo_yes_over": 28.15,
+    "bo_no_under": 51.94,
+    "bo_no_over": 6.6,
+    "bo_yes_under": 13.31
+   },
+   "expectedGoals": {
+    "home": 1.17,
+    "away": 0.92
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-28T01:40:00+00:00",
+     "opponent": "Millonarios",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-11-25T01:30:00+00:00",
+     "opponent": "Deportivo Cali",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-11-20T23:35:00+00:00",
+     "opponent": "Bucaramanga",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    },
+    {
+     "date": "2026-11-18T01:30:00+00:00",
+     "opponent": "Internacional de Bogota",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 1,
+     "outcome": "E",
+     "score": "1–1"
+    },
+    {
+     "date": "2026-11-14T20:30:00+00:00",
+     "opponent": "Deportivo Pereira",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–2"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-28T01:40:00+00:00",
+     "opponent": "America de Cali",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-11-24T23:20:00+00:00",
+     "opponent": "Bucaramanga",
+     "atHome": true,
+     "goalsFor": 4,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "4–1"
+    },
+    {
+     "date": "2026-11-21T01:40:00+00:00",
+     "opponent": "Deportivo Cali",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-11-14T20:30:00+00:00",
+     "opponent": "Alianza Valledupar",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-11-08T23:10:00+00:00",
+     "opponent": "Deportes Tolima",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "2–1"
+    }
+   ],
+   "quality": "exploratory"
   }
  ],
  "check": {
-  "ok": true,
-  "problems": []
- }
+  "ok": false,
+  "problems": [
+   "long:match-5"
+  ]
+ },
+ "nota": "Diario 01/12: 5 partidos (solo hay 9 con probabilidades; incluye 2 de la lista de Estelares)."
 }
