@@ -211,9 +211,9 @@
   {
    "id": "match-5",
    "matchIndex": 4,
-   "text": "Y cerramos con todo en la Liga de Colombia: America de Cali contra Millonarios. Llegan parejos: America de Cali ganó dos de sus últimos cinco y Millonarios, dos. El pronóstico de PICKRIX: gana America de Cali, con 42 %. Doble oportunidad: America de Cali o empate, con 71 %. Y el combinado: que no anoten ambos y Under 2.5, con 52 %.",
+   "text": "Y cerramos con todo en la Liga de Colombia: América de Cali contra Millonarios. Llegan parejos: América de Cali ganó dos de sus últimos cinco y Millonarios, dos. El pronóstico de PICKRIX: gana América de Cali, con 42 %. Doble oportunidad: América de Cali o empate, con 71 %. Y el combinado: que no anoten ambos y Under 2.5, con 52 %.",
    "highlights": [
-    "America de Cali",
+    "América de Cali",
     "Millonarios",
     "42 %",
     "71 %",
@@ -221,32 +221,32 @@
    ],
    "analysis": {
     "facts": [
-     "Llegan parejos: America de Cali ganó dos de sus últimos cinco y Millonarios, dos.",
-     "El pronóstico de PICKRIX: gana America de Cali, con 42 %.",
-     "Doble oportunidad: America de Cali o empate, con 71 %.",
+     "Llegan parejos: América de Cali ganó dos de sus últimos cinco y Millonarios, dos.",
+     "El pronóstico de PICKRIX: gana América de Cali, con 42 %.",
+     "Doble oportunidad: América de Cali o empate, con 71 %.",
      "Y el combinado: que no anoten ambos y Under 2.5, con 52 %."
     ],
     "highlights": [
-     "America de Cali",
+     "América de Cali",
      "Millonarios",
      "42 %",
      "71 %",
      "52 %"
     ],
-    "favorite": "America de Cali",
+    "favorite": "América de Cali",
     "top": {
      "key": "home",
      "p": 42
     },
     "picks": {
      "result": {
-      "team": "America de Cali",
+      "team": "América de Cali",
       "side": "home",
       "p": 42,
       "clear": true
      },
      "dc": {
-      "label": "America de Cali o empate",
+      "label": "América de Cali o empate",
       "code": "1X",
       "p": 71
      },
