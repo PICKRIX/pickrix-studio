@@ -1,0 +1,914 @@
+{
+ "date": "2026-12-05",
+ "greeting": "AMANTES_DEL_DEPORTE",
+ "saludo": "¡Qué tal, amantes del deporte! Antes de que comience la acción, veamos qué nos cuentan los números. Estos son los cinco encuentros que hoy están en el radar de PICKRIX. ¡Comenzamos!",
+ "despedida": "¡Hasta aquí nuestro radar deportivo de hoy! Porque disfrutar del deporte también es entenderlo. Encuentren más estadísticas y análisis en pickrixapp punto com. Nos vemos en la próxima jornada. ¡No adivines, analiza!",
+ "segments": [
+  {
+   "id": "match-1",
+   "matchIndex": 0,
+   "text": "Arrancamos con un partidazo en la Premier: Aston Villa contra Crystal Palace. Entre los dos suman 16 goles en sus últimos cinco. El pronóstico de PICKRIX: gana Aston Villa, con 50 %. Doble oportunidad: Aston Villa o empate, con 74 %. Y en goles: ambos marcan, con 59 %.",
+   "highlights": [
+    "Aston Villa",
+    "Crystal Palace",
+    "50 %",
+    "74 %",
+    "59 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Entre los dos suman 16 goles en sus últimos cinco.",
+     "El pronóstico de PICKRIX: gana Aston Villa, con 50 %.",
+     "Doble oportunidad: Aston Villa o empate, con 74 %.",
+     "Y en goles: ambos marcan, con 59 %."
+    ],
+    "highlights": [
+     "Aston Villa",
+     "Crystal Palace",
+     "50 %",
+     "74 %",
+     "59 %"
+    ],
+    "favorite": "Aston Villa",
+    "top": {
+     "key": "home",
+     "p": 50
+    },
+    "picks": {
+     "result": {
+      "team": "Aston Villa",
+      "side": "home",
+      "p": 50,
+      "clear": true
+     },
+     "dc": {
+      "label": "Aston Villa o empate",
+      "code": "1X",
+      "p": 74
+     },
+     "goals": {
+      "label": "ambos marcan",
+      "p": 59,
+      "combo": false
+     }
+    },
+    "xgTotal": 3
+   }
+  },
+  {
+   "id": "match-2",
+   "matchIndex": 1,
+   "text": "Seguimos en la Premier: Bournemouth contra Hull City. Bournemouth ganó cuatro de sus últimos cinco; Hull City, dos. El pronóstico de PICKRIX: gana Bournemouth, con 58 %. Doble oportunidad: Bournemouth o empate, con 82 %. Y en goles: que no anoten ambos, con 53 %.",
+   "highlights": [
+    "Bournemouth",
+    "Hull City",
+    "58 %",
+    "82 %",
+    "53 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Bournemouth ganó cuatro de sus últimos cinco; Hull City, dos.",
+     "El pronóstico de PICKRIX: gana Bournemouth, con 58 %.",
+     "Doble oportunidad: Bournemouth o empate, con 82 %.",
+     "Y en goles: que no anoten ambos, con 53 %."
+    ],
+    "highlights": [
+     "Bournemouth",
+     "Hull City",
+     "58 %",
+     "82 %",
+     "53 %"
+    ],
+    "favorite": "Bournemouth",
+    "top": {
+     "key": "home",
+     "p": 58
+    },
+    "picks": {
+     "result": {
+      "team": "Bournemouth",
+      "side": "home",
+      "p": 58,
+      "clear": true
+     },
+     "dc": {
+      "label": "Bournemouth o empate",
+      "code": "1X",
+      "p": 82
+     },
+     "goals": {
+      "label": "que no anoten ambos",
+      "p": 53,
+      "combo": false
+     }
+    },
+    "xgTotal": 2.6
+   }
+  },
+  {
+   "id": "match-3",
+   "matchIndex": 2,
+   "text": "Ojo con este duelo en la Serie A: Frosinone contra Inter. Entre los dos suman 24 goles en sus últimos cinco. El pronóstico de PICKRIX: gana Frosinone, con 44 %. Doble oportunidad: Frosinone o empate, con 65 %. Y el combinado: ambos marcan y Over 2.5, con 61 %.",
+   "highlights": [
+    "Frosinone",
+    "Inter",
+    "44 %",
+    "65 %",
+    "61 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Entre los dos suman 24 goles en sus últimos cinco.",
+     "El pronóstico de PICKRIX: gana Frosinone, con 44 %.",
+     "Doble oportunidad: Frosinone o empate, con 65 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 61 %."
+    ],
+    "highlights": [
+     "Frosinone",
+     "Inter",
+     "44 %",
+     "65 %",
+     "61 %"
+    ],
+    "favorite": "Frosinone",
+    "top": {
+     "key": "home",
+     "p": 44
+    },
+    "picks": {
+     "result": {
+      "team": "Frosinone",
+      "side": "home",
+      "p": 44,
+      "clear": true
+     },
+     "dc": {
+      "label": "Frosinone o empate",
+      "code": "1X",
+      "p": 65
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 61,
+      "combo": true
+     }
+    },
+    "xgTotal": 3.7
+   }
+  },
+  {
+   "id": "match-4",
+   "matchIndex": 3,
+   "text": "Aquí los números se ponen interesantes en la Serie A: Napoli contra Lecce. Lecce no ganó en sus últimos cinco; Napoli, solo uno. El pronóstico de PICKRIX: gana Napoli, con 57 %. Doble oportunidad: Napoli o empate, con 78 %. Y en goles: Over 2.5, con 62 %.",
+   "highlights": [
+    "Napoli",
+    "Lecce",
+    "57 %",
+    "78 %",
+    "62 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Lecce no ganó en sus últimos cinco; Napoli, solo uno.",
+     "El pronóstico de PICKRIX: gana Napoli, con 57 %.",
+     "Doble oportunidad: Napoli o empate, con 78 %.",
+     "Y en goles: Over 2.5, con 62 %."
+    ],
+    "highlights": [
+     "Napoli",
+     "Lecce",
+     "57 %",
+     "78 %",
+     "62 %"
+    ],
+    "favorite": "Napoli",
+    "top": {
+     "key": "home",
+     "p": 57
+    },
+    "picks": {
+     "result": {
+      "team": "Napoli",
+      "side": "home",
+      "p": 57,
+      "clear": true
+     },
+     "dc": {
+      "label": "Napoli o empate",
+      "code": "1X",
+      "p": 78
+     },
+     "goals": {
+      "label": "Over 2.5",
+      "p": 62,
+      "combo": false
+     }
+    },
+    "xgTotal": 3.2
+   }
+  },
+  {
+   "id": "match-5",
+   "matchIndex": 4,
+   "text": "Y cerramos con todo en LaLiga: Barcelona contra Celta Vigo. Barcelona ganó sus últimos cinco; Celta Vigo, uno. El pronóstico de PICKRIX: gana Barcelona, con 62 %. Doble oportunidad: Barcelona o empate, con 82 %. Y el combinado: ambos marcan y Over 2.5, con 54 %.",
+   "highlights": [
+    "Barcelona",
+    "Celta Vigo",
+    "62 %",
+    "82 %",
+    "54 %"
+   ],
+   "analysis": {
+    "facts": [
+     "Barcelona ganó sus últimos cinco; Celta Vigo, uno.",
+     "El pronóstico de PICKRIX: gana Barcelona, con 62 %.",
+     "Doble oportunidad: Barcelona o empate, con 82 %.",
+     "Y el combinado: ambos marcan y Over 2.5, con 54 %."
+    ],
+    "highlights": [
+     "Barcelona",
+     "Celta Vigo",
+     "62 %",
+     "82 %",
+     "54 %"
+    ],
+    "favorite": "Barcelona",
+    "top": {
+     "key": "home",
+     "p": 62
+    },
+    "picks": {
+     "result": {
+      "team": "Barcelona",
+      "side": "home",
+      "p": 62,
+      "clear": true
+     },
+     "dc": {
+      "label": "Barcelona o empate",
+      "code": "1X",
+      "p": 82
+     },
+     "goals": {
+      "label": "ambos marcan y Over 2.5",
+      "p": 54,
+      "combo": true
+     }
+    },
+    "xgTotal": 3.5
+   }
+  }
+ ],
+ "matches": [
+  {
+   "id": "1557497",
+   "date": "2026-12-05T09:00:00-06:00",
+   "league": "Premier League",
+   "code": "39",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "homeLogo": "https://media.api-sports.io/football/teams/66.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/52.png",
+   "importance": 88,
+   "oneXtwo": {
+    "home": 50.24,
+    "draw": 23.34,
+    "away": 26.42
+   },
+   "markets": {
+    "over15": 80.05,
+    "under15": 19.95,
+    "over25": 57.62,
+    "under25": 42.38,
+    "over35": 35.22,
+    "under35": 64.78,
+    "btts_yes": 58.62,
+    "btts_no": 41.38,
+    "bo_yes_over": 47.78,
+    "bo_no_under": 31.54,
+    "bo_no_over": 9.84,
+    "bo_yes_under": 10.84
+   },
+   "expectedGoals": {
+    "home": 1.77,
+    "away": 1.22
+   },
+   "homeRecent": [
+    {
+     "date": "2026-12-02T20:15:00+00:00",
+     "opponent": "Everton",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-11-28T17:30:00+00:00",
+     "opponent": "Ipswich",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    },
+    {
+     "date": "2026-11-24T17:45:00+00:00",
+     "opponent": "Galatasaray",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-21T15:00:00+00:00",
+     "opponent": "Sunderland",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-11-08T16:30:00+00:00",
+     "opponent": "Manchester United",
+     "atHome": false,
+     "goalsFor": 4,
+     "goalsAgainst": 4,
+     "outcome": "E",
+     "score": "4–4"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-12-02T19:30:00+00:00",
+     "opponent": "Chelsea",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-11-29T14:05:00+00:00",
+     "opponent": "Hull City",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "2–3"
+    },
+    {
+     "date": "2026-11-26T20:00:00+00:00",
+     "opponent": "Real Sociedad",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-11-21T15:00:00+00:00",
+     "opponent": "Coventry",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "3–2"
+    },
+    {
+     "date": "2026-11-08T14:00:00+00:00",
+     "opponent": "Liverpool",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "1–3"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
+   "id": "1557498",
+   "date": "2026-12-05T09:00:00-06:00",
+   "league": "Premier League",
+   "code": "39",
+   "home": "Bournemouth",
+   "away": "Hull City",
+   "homeLogo": "https://media.api-sports.io/football/teams/35.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/64.png",
+   "importance": 88,
+   "oneXtwo": {
+    "home": 58.15,
+    "draw": 23.67,
+    "away": 18.18
+   },
+   "markets": {
+    "over15": 72.47,
+    "under15": 27.53,
+    "over25": 47.14,
+    "under25": 52.86,
+    "over35": 25.53,
+    "under35": 74.47,
+    "btts_yes": 46.7,
+    "btts_no": 53.3,
+    "bo_yes_over": 35.52,
+    "bo_no_under": 41.68,
+    "bo_no_over": 11.62,
+    "bo_yes_under": 11.18
+   },
+   "expectedGoals": {
+    "home": 1.72,
+    "away": 0.84
+   },
+   "homeRecent": [
+    {
+     "date": "2026-12-02T20:15:00+00:00",
+     "opponent": "Brighton",
+     "atHome": true,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-11-29T14:05:00+00:00",
+     "opponent": "Fulham",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-11-26T17:45:00+00:00",
+     "opponent": "Celta Vigo",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-11-21T15:00:00+00:00",
+     "opponent": "Nottingham Forest",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-11-08T14:00:00+00:00",
+     "opponent": "Ipswich",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–2"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-12-02T19:30:00+00:00",
+     "opponent": "Nottingham Forest",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 1,
+     "outcome": "E",
+     "score": "1–1"
+    },
+    {
+     "date": "2026-11-29T14:05:00+00:00",
+     "opponent": "Crystal Palace",
+     "atHome": false,
+     "goalsFor": 3,
+     "goalsAgainst": 2,
+     "outcome": "G",
+     "score": "2–3"
+    },
+    {
+     "date": "2026-11-22T14:00:00+00:00",
+     "opponent": "Brighton",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-11-07T15:00:00+00:00",
+     "opponent": "Arsenal",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-10-31T15:00:00+00:00",
+     "opponent": "Ipswich",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
+   "id": "1550220",
+   "date": "2026-12-05T11:00:00-06:00",
+   "league": "Serie A",
+   "code": "135",
+   "home": "Frosinone",
+   "away": "Inter",
+   "homeLogo": "https://media.api-sports.io/football/teams/512.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/505.png",
+   "importance": 90,
+   "oneXtwo": {
+    "home": 43.7,
+    "draw": 21.65,
+    "away": 34.65
+   },
+   "markets": {
+    "over15": 87.89,
+    "under15": 12.11,
+    "over25": 70.56,
+    "under25": 29.44,
+    "over35": 49.49,
+    "under35": 50.51,
+    "btts_yes": 70.12,
+    "btts_no": 29.88,
+    "bo_yes_over": 61.49,
+    "bo_no_under": 20.81,
+    "bo_no_over": 9.07,
+    "bo_yes_under": 8.63
+   },
+   "expectedGoals": {
+    "home": 1.94,
+    "away": 1.71
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-28T14:00:00+00:00",
+     "opponent": "Parma",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "3–0"
+    },
+    {
+     "date": "2026-11-22T17:00:00+00:00",
+     "opponent": "AC Milan",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 5,
+     "outcome": "P",
+     "score": "5–1"
+    },
+    {
+     "date": "2026-11-07T14:00:00+00:00",
+     "opponent": "Cagliari",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-01T14:00:00+00:00",
+     "opponent": "Torino",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-10-29T17:30:00+00:00",
+     "opponent": "Lecce",
+     "atHome": true,
+     "goalsFor": 5,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "5–1"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-12-01T20:00:00+00:00",
+     "opponent": "Genoa",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-28T19:45:00+00:00",
+     "opponent": "Genoa",
+     "atHome": true,
+     "goalsFor": 4,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "4–0"
+    },
+    {
+     "date": "2026-11-25T20:00:00+00:00",
+     "opponent": "VfB Stuttgart",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "2–0"
+    },
+    {
+     "date": "2026-11-22T19:45:00+00:00",
+     "opponent": "Atalanta",
+     "atHome": false,
+     "goalsFor": 4,
+     "goalsAgainst": 4,
+     "outcome": "E",
+     "score": "4–4"
+    },
+    {
+     "date": "2026-11-08T17:00:00+00:00",
+     "opponent": "Como",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "2–0"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
+   "id": "1550225",
+   "date": "2026-12-05T13:45:00-06:00",
+   "league": "Serie A",
+   "code": "135",
+   "home": "Napoli",
+   "away": "Lecce",
+   "homeLogo": "https://media.api-sports.io/football/teams/492.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/867.png",
+   "importance": 90,
+   "oneXtwo": {
+    "home": 57.09,
+    "draw": 21.37,
+    "away": 21.54
+   },
+   "markets": {
+    "over15": 82.64,
+    "under15": 17.36,
+    "over25": 61.63,
+    "under25": 38.37,
+    "over35": 39.35,
+    "under35": 60.65,
+    "btts_yes": 59.65,
+    "btts_no": 40.35,
+    "bo_yes_over": 49.9,
+    "bo_no_under": 28.62,
+    "bo_no_over": 11.74,
+    "bo_yes_under": 9.75
+   },
+   "expectedGoals": {
+    "home": 2.02,
+    "away": 1.16
+   },
+   "homeRecent": [
+    {
+     "date": "2026-11-29T14:00:00+00:00",
+     "opponent": "Sassuolo",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 0,
+     "outcome": "E",
+     "score": "0–0"
+    },
+    {
+     "date": "2026-11-24T20:00:00+00:00",
+     "opponent": "Manchester City",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 2,
+     "outcome": "E",
+     "score": "2–2"
+    },
+    {
+     "date": "2026-11-21T19:45:00+00:00",
+     "opponent": "Torino",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-08T11:30:00+00:00",
+     "opponent": "Lazio",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 1,
+     "outcome": "E",
+     "score": "1–1"
+    },
+    {
+     "date": "2026-11-04T20:00:00+00:00",
+     "opponent": "FC Porto",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 4,
+     "outcome": "P",
+     "score": "4–1"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-11-30T17:30:00+00:00",
+     "opponent": "Atalanta",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-11-21T14:00:00+00:00",
+     "opponent": "Lazio",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 3,
+     "outcome": "P",
+     "score": "3–0"
+    },
+    {
+     "date": "2026-11-07T14:00:00+00:00",
+     "opponent": "Torino",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 1,
+     "outcome": "E",
+     "score": "1–1"
+    },
+    {
+     "date": "2026-11-01T17:00:00+00:00",
+     "opponent": "Genoa",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-10-29T17:30:00+00:00",
+     "opponent": "Frosinone",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 5,
+     "outcome": "P",
+     "score": "5–1"
+    }
+   ],
+   "quality": "exploratory"
+  },
+  {
+   "id": "1570476",
+   "date": "2026-12-05T14:00:00-06:00",
+   "league": "LaLiga",
+   "code": "140",
+   "home": "Barcelona",
+   "away": "Celta Vigo",
+   "homeLogo": "https://media.api-sports.io/football/teams/529.png",
+   "awayLogo": "https://media.api-sports.io/football/teams/538.png",
+   "importance": 100,
+   "oneXtwo": {
+    "home": 62.4,
+    "draw": 19.12,
+    "away": 18.48
+   },
+   "markets": {
+    "over15": 86.36,
+    "under15": 13.64,
+    "over25": 67.83,
+    "under25": 32.17,
+    "over35": 46.24,
+    "under35": 53.76,
+    "btts_yes": 62.61,
+    "btts_no": 37.39,
+    "bo_yes_over": 54.29,
+    "bo_no_under": 23.85,
+    "bo_no_over": 13.53,
+    "bo_yes_under": 8.32
+   },
+   "expectedGoals": {
+    "home": 2.31,
+    "away": 1.19
+   },
+   "homeRecent": [
+    {
+     "date": "2026-12-02T20:30:00+00:00",
+     "opponent": "Atletico Madrid",
+     "atHome": true,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-11-29T15:15:00+00:00",
+     "opponent": "Deportivo La Coruna",
+     "atHome": false,
+     "goalsFor": 5,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–5"
+    },
+    {
+     "date": "2026-11-25T17:45:00+00:00",
+     "opponent": "Sabah FA",
+     "atHome": false,
+     "goalsFor": 4,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–4"
+    },
+    {
+     "date": "2026-11-22T13:00:00+00:00",
+     "opponent": "Villarreal",
+     "atHome": true,
+     "goalsFor": 3,
+     "goalsAgainst": 2,
+     "outcome": "G",
+     "score": "3–2"
+    },
+    {
+     "date": "2026-11-08T20:00:00+00:00",
+     "opponent": "Atletico Madrid",
+     "atHome": false,
+     "goalsFor": 2,
+     "goalsAgainst": 1,
+     "outcome": "G",
+     "score": "1–2"
+    }
+   ],
+   "awayRecent": [
+    {
+     "date": "2026-12-02T20:00:00+00:00",
+     "opponent": "Arosa",
+     "atHome": false,
+     "goalsFor": 0,
+     "goalsAgainst": 1,
+     "outcome": "P",
+     "score": "1–0"
+    },
+    {
+     "date": "2026-11-29T17:30:00+00:00",
+     "opponent": "Villarreal",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-11-26T17:45:00+00:00",
+     "opponent": "Bournemouth",
+     "atHome": true,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "1–2"
+    },
+    {
+     "date": "2026-11-21T20:00:00+00:00",
+     "opponent": "Real Madrid",
+     "atHome": false,
+     "goalsFor": 1,
+     "goalsAgainst": 2,
+     "outcome": "P",
+     "score": "2–1"
+    },
+    {
+     "date": "2026-11-13T20:00:00+00:00",
+     "opponent": "Salamanca UDS",
+     "atHome": false,
+     "goalsFor": 5,
+     "goalsAgainst": 0,
+     "outcome": "G",
+     "score": "0–5"
+    }
+   ],
+   "quality": "exploratory"
+  }
+ ],
+ "check": {
+  "ok": true,
+  "problems": []
+ }
+}
