@@ -15,6 +15,17 @@ node daily/frames.mjs $P | while read -r nombre cuadro; do
 done
 cp "$O/PARTIDOS.png" "$O/PORTADA.png"; [ -n "$ED" ] && mv "$O/PARTIDOS.png" "$O/PARTIDOS_ESTELARES.png" || true
 node daily/srt.mjs $P "$O/SUBTITULOS.srt"
+# Portada = pantalla de partidos: el video arranca con 0.5 s de esa imagen (redes usan el 1.er cuadro como portada).
+if [ "${PORTADA_INICIO:-1}" = 1 ]; then
+ T=$(mktemp -d)
+ ffmpeg -v error -y -loop 1 -t 0.5 -framerate 30 -i "$O/PORTADA.png" -f lavfi -t 0.5 -i anullsrc=r=48000:cl=stereo \
+  -vf "scale=1080:1920,format=yuv420p" -c:v libx264 -crf 18 -c:a aac -shortest "$T/portada.mp4"
+ ffmpeg -v error -y -i "$T/portada.mp4" -i "$O/VIDEO_FINAL.mp4" -filter_complex "[1:a]aresample=48000,aformat=channel_layouts=stereo[a1];[0:v][0:a][1:v][a1]concat=n=2:v=1:a=1[v][a]" \
+  -map "[v]" -map "[a]" -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -movflags +faststart "$T/final.mp4"
+ mv "$T/final.mp4" "$O/VIDEO_FINAL.mp4"
+ ffmpeg -v error -y -itsoffset 0.5 -i "$O/SUBTITULOS.srt" -c copy "$T/s.srt" && mv "$T/s.srt" "$O/SUBTITULOS.srt"
+ rm -rf "$T"
+fi
 [ -f "$VOZ/analisis.mp3" ] && cp "$VOZ/analisis.mp3" "$O/VOZ_EN_OFF.mp3"
 [ -f "$VOZ/GUION_HEYGEN.txt" ] && cp "$VOZ/GUION_HEYGEN.txt" "$O/GUION_COMPLETO.txt" || cp "muestras/$FECHA/GUION_COMPLETO.txt" "$O/GUION_COMPLETO.txt"
 node -e "
